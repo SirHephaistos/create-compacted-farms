@@ -1,48 +1,80 @@
 {
+ "credit": "Create Compacted Farms",
  "ambientocclusion": false,
  "textures": {
-  "belt": "createcompactedfarms:block/compacted_coop/belt",
-  "particle": "createcompactedfarms:block/compacted_coop/belt"
+  "belt": "createcompactedfarms:block/compacted_coop/belt_scroll",
+  "particle": "createcompactedfarms:block/compacted_coop/belt_scroll"
  },
  "elements": [
   {
+   "name": "belt_0",
    "from": [
-    26.5,
-    11,
-    -12
+    29,
+    18.5,
+    -11
    ],
    "to": [
-    31,
-    12.5,
-    28
+    31.5,
+    18.625,
+    2
    ],
    "faces": {
     "up": {
-     "texture": "#belt",
      "uv": [
       0,
-      0,
-      16,
-      16
-     ]
-    },
-    "north": {
-     "texture": "#belt",
+      2,
+      2.5,
+      15
+     ],
+     "texture": "#belt"
+    }
+   }
+  },
+  {
+   "name": "belt_1",
+   "from": [
+    29,
+    18.5,
+    2
+   ],
+   "to": [
+    31.5,
+    18.625,
+    14
+   ],
+   "faces": {
+    "up": {
      "uv": [
       0,
-      0,
-      16,
-      1
-     ]
-    },
-    "south": {
-     "texture": "#belt",
+      2,
+      2.5,
+      14
+     ],
+     "texture": "#belt"
+    }
+   }
+  },
+  {
+   "name": "belt_2",
+   "from": [
+    29,
+    18.5,
+    14
+   ],
+   "to": [
+    31.5,
+    18.625,
+    27
+   ],
+   "faces": {
+    "up": {
      "uv": [
       0,
-      0,
-      16,
-      1
-     ]
+      2,
+      2.5,
+      15
+     ],
+     "texture": "#belt"
     }
    }
   }

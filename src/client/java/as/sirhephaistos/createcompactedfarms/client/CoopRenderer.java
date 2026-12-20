@@ -16,6 +16,10 @@ import net.createmod.catnip.render.SpriteShifter;
 import net.createmod.catnip.render.SuperByteBuffer;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
+import net.minecraft.client.model.ChickenModel;
+import net.minecraft.client.model.geom.ModelLayers;
+import net.minecraft.client.renderer.texture.OverlayTexture;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.client.renderer.entity.ItemRenderer;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemDisplayContext;
@@ -48,13 +52,17 @@ public class CoopRenderer extends KineticBlockEntityRenderer<CoopBlockEntity> {
 	private static PartialModel UPPER, COLLECTOR, BELT, HEN, HEN_HEAD, NEEDLE, VANE;
 	private static SpriteShiftEntry BELT_SHIFT;
 
+	private static final ResourceLocation CHICKEN_TEXTURE = new ResourceLocation("textures/entity/chicken.png");
+
 	private final Font font;
+	/** The vanilla chicken model, driven by hand (no entity): null only if its layer failed to bake, then the hen partials are used. */
+	private final ChickenModel<?> chicken;
 
 	public static void initPartials() {
 		UPPER = partial("upper");
 		COLLECTOR = partial("collector");
 		BELT = partial("belt");
-		HEN = partial("hen");
+		HEN = partial("hen_body");
 		HEN_HEAD = partial("hen_head");
 		NEEDLE = partial("needle");
 		VANE = partial("vane");
@@ -78,6 +86,13 @@ public class CoopRenderer extends KineticBlockEntityRenderer<CoopBlockEntity> {
 	public CoopRenderer(BlockEntityRendererProvider.Context context) {
 		super(context);
 		this.font = context.getFont();
+		ChickenModel<?> model = null;
+		try {
+			model = new ChickenModel<>(context.bakeLayer(ModelLayers.CHICKEN));
+		} catch (RuntimeException e) {
+			CreateCompactedFarms.LOGGER.warn("Chicken model unavailable, using the hen partials", e);
+		}
+		this.chicken = model;
 	}
 
 	@Override
@@ -131,9 +146,7 @@ public class CoopRenderer extends KineticBlockEntityRenderer<CoopBlockEntity> {
 
 		int animals = be.animals();
 		int maxAnimals = Math.max(1, FarmsConfig.get().maxAnimals);
-		if (be.isProducing() && animals > 0) renderBeltItems(be, ms, buffer, travelled, animals, maxAnimals, light, overlay);
-
-		if (animals > 0) renderHens(be, state, ms, cutout, time, powered, animals, maxAnimals, light, upperLight);
+		if (animals > 0) renderHens(be, state, ms, buffer, time, powered, animals, light, upperLight);
 
 		// Gauge needle by fill level.
 		float fill = Mth.clamp(animals / (float) maxAnimals, 0, 1);
@@ -142,7 +155,7 @@ public class CoopRenderer extends KineticBlockEntityRenderer<CoopBlockEntity> {
 				.translate(NEEDLE_PIVOT_X * PX, NEEDLE_PIVOT_Y * PX, NEEDLE_PIVOT_Z * PX)
 				.rotateZ(needle)
 				.translate(-NEEDLE_PIVOT_X * PX, (NEEDLE_MODEL_OFFSET_Y - NEEDLE_PIVOT_Y) * PX, -NEEDLE_PIVOT_Z * PX)
-				.light(upperLight).renderInto(ms, cutout);
+				.light(light).renderInto(ms, buffer.getBuffer(RenderType.cutout()));
 
 		if (vanePresent()) {
 			float vane = (time * VANE_DEG_PER_TICK % 360F) * Mth.DEG_TO_RAD;
@@ -150,18 +163,21 @@ public class CoopRenderer extends KineticBlockEntityRenderer<CoopBlockEntity> {
 					.translate(VANE_PIVOT_X * PX, UPPER_OFFSET_Y * PX, VANE_PIVOT_Z * PX)
 					.rotateY(vane)
 					.translate(-VANE_PIVOT_X * PX, 0, -VANE_PIVOT_Z * PX)
-					.light(upperLight).renderInto(ms, cutout);
+					.light(upperLight).renderInto(ms, buffer.getBuffer(RenderType.cutout()));
 		}
 
 		renderCounter(animals, ms, buffer);
+		// Items last: the item renderer may switch buffers, so nothing written through a held consumer follows it.
+		if (be.isProducing() && animals > 0) renderBeltItems(be, ms, buffer, travelled, animals, maxAnimals, light, overlay);
 	}
 
-	/** Hens on the nest spots: more animals fill more spots. Bob, pecks and slow turns are deterministic per spot. */
-	private void renderHens(CoopBlockEntity be, BlockState state, PoseStack ms, VertexConsumer cutout, float time, boolean powered,
-			int animals, int maxAnimals, int light, int upperLight) {
-		int spots = HEN_SPOTS.length;
-		float perHen = maxAnimals / (float) spots;
-		int shown = Math.min(spots, Mth.ceil(animals / perHen));
+	/**
+	 * One hen per nest spot, up to the number of animals (so the windows are full from a handful of chickens up). Bob,
+	 * pecks, slow turns and a short looping walk along the window are deterministic per spot.
+	 */
+	private void renderHens(CoopBlockEntity be, BlockState state, PoseStack ms, MultiBufferSource buffer, float time, boolean powered,
+			int animals, int light, int upperLight) {
+		int shown = Math.min(HEN_SPOTS.length, animals);
 		float pace = powered ? 1F : 0.45F;
 		long posSeed = be.getBlockPos().asLong();
 		for (int i = 0; i < shown; i++) {
@@ -185,9 +201,34 @@ public class CoopRenderer extends KineticBlockEntityRenderer<CoopBlockEntity> {
 			float inPeriod = (t % period + period) % period;
 			float peck = inPeriod < HEN_PECK_TICKS ? Mth.sin(inPeriod / HEN_PECK_TICKS * Mth.PI) * HEN_PECK_DEG * Mth.DEG_TO_RAD : 0;
 
-			int l = spot[1] >= UPPER_OFFSET_Y - 16 ? upperLight : light;
-			henBase(CachedBuffers.partial(HEN, state), spot, bob, yaw).light(l).renderInto(ms, cutout);
-			henBase(CachedBuffers.partial(HEN_HEAD, state), spot, bob, yaw)
+			// Walk: slide back and forth along the window (the spot's own left-right axis), pausing at each end.
+			float w = Mth.sin(t * HEN_WALK_SPEED + phase * Mth.TWO_PI);
+			float walk = Mth.clamp(w * 1.4F, -1F, 1F) * HEN_WALK_PX;
+			float baseYaw = spot[3] * Mth.DEG_TO_RAD;
+			float[] at = {spot[0] + Mth.cos(baseYaw) * walk, spot[1], spot[2] + Mth.sin(baseYaw) * walk};
+
+			int l = spot[1] >= UPPER_OFFSET_Y ? upperLight : light;
+			if (chicken != null) {
+				// Legs swing while the walk moves, wings flap in a short burst now and then.
+				float speed = Math.abs(Mth.cos(t * HEN_WALK_SPEED + phase * Mth.TWO_PI)) * (Math.abs(w * 1.4F) < 1F ? 1F : 0F);
+				float flapPeriod = 160F + (seed >>> 8 & 127);
+				float inFlap = (t + phase * 97F) % flapPeriod;
+				float wings = inFlap < CHICKEN_FLAP_TICKS ? (Mth.sin(inFlap * 1.6F) + 1F) * 0.7F : 0F;
+				chicken.setupAnim(null, t * 0.6F, speed, wings, 0F, peck * Mth.RAD_TO_DEG);
+				ms.pushPose();
+				ms.translate(at[0] * PX, (at[1] + bob) * PX, at[2] * PX);
+				ms.mulPose(Axis.YP.rotation(-yaw));
+				ms.scale(CHICKEN_SCALE, CHICKEN_SCALE, CHICKEN_SCALE);
+				ms.scale(-1, -1, 1); // entity model space, as LivingEntityRenderer
+				ms.translate(0, -1.501F, 0);
+				chicken.renderToBuffer(ms, buffer.getBuffer(RenderType.entityCutoutNoCull(CHICKEN_TEXTURE)), l, OverlayTexture.NO_OVERLAY,
+						1F, 1F, 1F, 1F);
+				ms.popPose();
+				continue;
+			}
+			VertexConsumer cutout = buffer.getBuffer(RenderType.cutout());
+			henBase(CachedBuffers.partial(HEN, state), at, bob, yaw).light(l).renderInto(ms, cutout);
+			henBase(CachedBuffers.partial(HEN_HEAD, state), at, bob, yaw)
 					.translate(HEN_HEAD_PIVOT_X * PX, HEN_HEAD_PIVOT_Y * PX, HEN_HEAD_PIVOT_Z * PX)
 					.rotateX(-peck)
 					.translate(-HEN_HEAD_PIVOT_X * PX, -HEN_HEAD_PIVOT_Y * PX, -HEN_HEAD_PIVOT_Z * PX)
