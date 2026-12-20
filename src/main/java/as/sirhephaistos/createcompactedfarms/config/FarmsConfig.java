@@ -27,6 +27,12 @@ public final class FarmsConfig {
 		public double stress = 8;
 		/** Total items (all products together) held inside a farm when nothing takes them out; production stops when full. */
 		public int bufferSize = 64;
+		/** Client: draw the product items riding the belt (one item render per egg on the belt, per coop, per frame). */
+		public boolean renderBeltItems = false;
+		/** Client: draw the moving parts (collector, belt scroll, needle, vane). When false only the static model and the counter show. */
+		public boolean animations = true;
+		/** Client: moving parts are drawn only within this many blocks of the camera. */
+		public int animationDistance = 24;
 	}
 
 	private FarmsConfig() {}
@@ -47,6 +53,7 @@ public final class FarmsConfig {
 			data.minRpm = Math.max(1, data.minRpm);
 			data.stress = Math.max(0, data.stress);
 			data.bufferSize = Math.max(1, data.bufferSize);
+			data.animationDistance = Math.max(0, data.animationDistance);
 			Files.createDirectories(FILE.getParent());
 			try (Writer w = Files.newBufferedWriter(FILE)) {
 				GSON.toJson(data, w);

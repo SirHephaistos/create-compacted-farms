@@ -31,12 +31,6 @@
   "coop_31": "createcompactedfarms:block/compacted_coop/coop_31",
   "coop_32": "createcompactedfarms:block/compacted_coop/coop_32",
   "coop_33": "createcompactedfarms:block/compacted_coop/coop_33",
-  "coop_34": "createcompactedfarms:block/compacted_coop/coop_34",
-  "coop_35": "createcompactedfarms:block/compacted_coop/coop_35",
-  "coop_36": "createcompactedfarms:block/compacted_coop/coop_36",
-  "coop_37": "createcompactedfarms:block/compacted_coop/coop_37",
-  "coop_38": "createcompactedfarms:block/compacted_coop/coop_38",
-  "coop_39": "createcompactedfarms:block/compacted_coop/coop_39",
   "coop_4": "createcompactedfarms:block/compacted_coop/coop_4",
   "coop_5": "createcompactedfarms:block/compacted_coop/coop_5",
   "coop_6": "createcompactedfarms:block/compacted_coop/coop_6",
@@ -66,7 +60,7 @@
       15.0,
       16.0
      ],
-     "texture": "#coop_34"
+     "texture": "#coop_31"
     },
     "west": {
      "uv": [
@@ -75,7 +69,7 @@
       15.0,
       16.0
      ],
-     "texture": "#coop_34"
+     "texture": "#coop_31"
     },
     "up": {
      "uv": [
@@ -84,7 +78,7 @@
       15.0,
       15.0
      ],
-     "texture": "#coop_17"
+     "texture": "#coop_14"
     },
     "down": {
      "uv": [
@@ -93,7 +87,7 @@
       15.0,
       15.0
      ],
-     "texture": "#coop_21"
+     "texture": "#coop_18"
     }
    }
   },
@@ -117,7 +111,7 @@
       16.0,
       16.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "up": {
      "uv": [
@@ -126,7 +120,7 @@
       15.0,
       16.0
      ],
-     "texture": "#coop_4"
+     "texture": "#coop_2"
     },
     "down": {
      "uv": [
@@ -135,7 +129,7 @@
       15.0,
       16.0
      ],
-     "texture": "#coop_6"
+     "texture": "#coop_4"
     }
    }
   },
@@ -159,7 +153,7 @@
       15.0,
       16.0
      ],
-     "texture": "#coop_34"
+     "texture": "#coop_31"
     },
     "west": {
      "uv": [
@@ -168,7 +162,7 @@
       15.0,
       16.0
      ],
-     "texture": "#coop_34"
+     "texture": "#coop_31"
     },
     "up": {
      "uv": [
@@ -177,7 +171,7 @@
       15.0,
       15.0
      ],
-     "texture": "#coop_18"
+     "texture": "#coop_15"
     },
     "down": {
      "uv": [
@@ -186,7 +180,7 @@
       15.0,
       15.0
      ],
-     "texture": "#coop_21"
+     "texture": "#coop_18"
     }
    }
   },
@@ -210,7 +204,7 @@
       16.0,
       16.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "up": {
      "uv": [
@@ -219,7 +213,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_7"
+     "texture": "#coop_5"
     },
     "down": {
      "uv": [
@@ -228,7 +222,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_9"
+     "texture": "#coop_7"
     }
    }
   },
@@ -252,7 +246,7 @@
       16.0,
       16.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "up": {
      "uv": [
@@ -261,7 +255,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_8"
+     "texture": "#coop_6"
     },
     "down": {
      "uv": [
@@ -270,7 +264,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_9"
+     "texture": "#coop_7"
     }
    }
   },
@@ -294,7 +288,7 @@
       15.0,
       16.0
      ],
-     "texture": "#coop_34"
+     "texture": "#coop_31"
     },
     "east": {
      "uv": [
@@ -303,7 +297,7 @@
       15.0,
       16.0
      ],
-     "texture": "#coop_34"
+     "texture": "#coop_31"
     },
     "up": {
      "uv": [
@@ -312,7 +306,7 @@
       15.0,
       15.0
      ],
-     "texture": "#coop_19"
+     "texture": "#coop_16"
     },
     "down": {
      "uv": [
@@ -321,7 +315,7 @@
       15.0,
       15.0
      ],
-     "texture": "#coop_21"
+     "texture": "#coop_18"
     }
    }
   },
@@ -345,7 +339,7 @@
       16.0,
       16.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "up": {
      "uv": [
@@ -354,7 +348,7 @@
       15.0,
       16.0
      ],
-     "texture": "#coop_5"
+     "texture": "#coop_3"
     },
     "down": {
      "uv": [
@@ -363,7 +357,7 @@
       15.0,
       16.0
      ],
-     "texture": "#coop_6"
+     "texture": "#coop_4"
     }
    }
   },
@@ -387,7 +381,7 @@
       15.0,
       16.0
      ],
-     "texture": "#coop_34"
+     "texture": "#coop_31"
     },
     "east": {
      "uv": [
@@ -396,7 +390,7 @@
       15.0,
       16.0
      ],
-     "texture": "#coop_34"
+     "texture": "#coop_31"
     },
     "up": {
      "uv": [
@@ -405,7 +399,7 @@
       15.0,
       15.0
      ],
-     "texture": "#coop_20"
+     "texture": "#coop_17"
     },
     "down": {
      "uv": [
@@ -414,7 +408,7 @@
       15.0,
       15.0
      ],
-     "texture": "#coop_21"
+     "texture": "#coop_18"
     }
    }
   },
@@ -438,7 +432,7 @@
       16.0,
       16.0
      ],
-     "texture": "#coop_31"
+     "texture": "#coop_28"
     },
     "up": {
      "uv": [
@@ -447,7 +441,7 @@
       16.0,
       13.5
      ],
-     "texture": "#coop_33"
+     "texture": "#coop_30"
     },
     "down": {
      "uv": [
@@ -456,7 +450,7 @@
       16.0,
       12.0
      ],
-     "texture": "#coop_34"
+     "texture": "#coop_31"
     }
    }
   },
@@ -480,7 +474,7 @@
       16.0,
       16.0
      ],
-     "texture": "#coop_31"
+     "texture": "#coop_28"
     },
     "up": {
      "uv": [
@@ -489,7 +483,7 @@
       16.0,
       6.0
      ],
-     "texture": "#coop_34"
+     "texture": "#coop_31"
     },
     "down": {
      "uv": [
@@ -498,7 +492,7 @@
       16.0,
       12.0
      ],
-     "texture": "#coop_34"
+     "texture": "#coop_31"
     }
    }
   },
@@ -522,7 +516,7 @@
       15.0,
       4.0
      ],
-     "texture": "#coop_33"
+     "texture": "#coop_30"
     },
     "up": {
      "uv": [
@@ -531,16 +525,16 @@
       15.0,
       15.0
      ],
-     "texture": "#coop_32"
+     "texture": "#coop_29"
     },
     "down": {
      "uv": [
       6.0,
-      8.0,
+      0.0,
       12.0,
-      12.0
+      4.0
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     }
    }
   },
@@ -564,25 +558,25 @@
       15.0,
       4.0
      ],
-     "texture": "#coop_33"
+     "texture": "#coop_30"
     },
     "up": {
      "uv": [
       0.0,
-      8.0,
+      0.0,
       6.0,
-      12.0
+      4.0
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     },
     "down": {
      "uv": [
       6.0,
-      8.0,
+      0.0,
       12.0,
-      12.0
+      4.0
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     }
    }
   },
@@ -606,7 +600,7 @@
       8.0,
       11.0
      ],
-     "texture": "#coop_32"
+     "texture": "#coop_29"
     },
     "south": {
      "uv": [
@@ -615,7 +609,7 @@
       8.0,
       11.0
      ],
-     "texture": "#coop_32"
+     "texture": "#coop_29"
     },
     "west": {
      "uv": [
@@ -624,7 +618,7 @@
       8.0,
       11.0
      ],
-     "texture": "#coop_32"
+     "texture": "#coop_29"
     },
     "east": {
      "uv": [
@@ -633,7 +627,7 @@
       8.0,
       11.0
      ],
-     "texture": "#coop_32"
+     "texture": "#coop_29"
     },
     "down": {
      "uv": [
@@ -642,7 +636,7 @@
       16.0,
       8.0
      ],
-     "texture": "#coop_32"
+     "texture": "#coop_29"
     }
    }
   },
@@ -666,7 +660,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "south": {
      "uv": [
@@ -675,7 +669,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "west": {
      "uv": [
@@ -684,7 +678,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "east": {
      "uv": [
@@ -693,7 +687,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     }
    }
   },
@@ -717,7 +711,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "south": {
      "uv": [
@@ -726,7 +720,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "west": {
      "uv": [
@@ -735,7 +729,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "east": {
      "uv": [
@@ -744,7 +738,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     }
    }
   },
@@ -768,7 +762,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "south": {
      "uv": [
@@ -777,7 +771,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "west": {
      "uv": [
@@ -786,7 +780,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "east": {
      "uv": [
@@ -795,7 +789,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     }
    }
   },
@@ -819,7 +813,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "south": {
      "uv": [
@@ -828,7 +822,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "west": {
      "uv": [
@@ -837,7 +831,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "east": {
      "uv": [
@@ -846,7 +840,7 @@
       15.0,
       11.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     }
    }
   },
@@ -870,7 +864,7 @@
       10.0,
       12.0
      ],
-     "texture": "#coop_31"
+     "texture": "#coop_28"
     },
     "south": {
      "uv": [
@@ -879,7 +873,7 @@
       10.0,
       12.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "west": {
      "uv": [
@@ -888,7 +882,7 @@
       15.5,
       12.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_26"
     },
     "east": {
      "uv": [
@@ -897,7 +891,7 @@
       15.5,
       12.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_26"
     },
     "up": {
      "uv": [
@@ -906,7 +900,7 @@
       10.0,
       16.0
      ],
-     "texture": "#coop_33"
+     "texture": "#coop_30"
     }
    }
   },
@@ -930,7 +924,7 @@
       10.0,
       12.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "south": {
      "uv": [
@@ -939,7 +933,7 @@
       10.0,
       12.0
      ],
-     "texture": "#coop_31"
+     "texture": "#coop_28"
     },
     "west": {
      "uv": [
@@ -948,7 +942,7 @@
       15.5,
       12.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_26"
     },
     "east": {
      "uv": [
@@ -957,7 +951,7 @@
       15.5,
       12.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_26"
     },
     "up": {
      "uv": [
@@ -966,7 +960,7 @@
       10.0,
       16.0
      ],
-     "texture": "#coop_33"
+     "texture": "#coop_30"
     }
    }
   },
@@ -990,7 +984,7 @@
       15.5,
       12.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_26"
     },
     "south": {
      "uv": [
@@ -999,7 +993,7 @@
       15.5,
       12.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_26"
     },
     "west": {
      "uv": [
@@ -1008,7 +1002,7 @@
       10.0,
       12.0
      ],
-     "texture": "#coop_31"
+     "texture": "#coop_28"
     },
     "east": {
      "uv": [
@@ -1017,7 +1011,7 @@
       10.0,
       12.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "up": {
      "uv": [
@@ -1026,7 +1020,7 @@
       12.5,
       10.0
      ],
-     "texture": "#coop_31"
+     "texture": "#coop_28"
     }
    }
   },
@@ -1050,7 +1044,7 @@
       15.5,
       12.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_26"
     },
     "south": {
      "uv": [
@@ -1059,7 +1053,7 @@
       15.5,
       12.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_26"
     },
     "west": {
      "uv": [
@@ -1068,7 +1062,7 @@
       10.0,
       12.0
      ],
-     "texture": "#coop_30"
+     "texture": "#coop_27"
     },
     "east": {
      "uv": [
@@ -1077,7 +1071,7 @@
       10.0,
       12.0
      ],
-     "texture": "#coop_31"
+     "texture": "#coop_28"
     },
     "up": {
      "uv": [
@@ -1086,7 +1080,7 @@
       12.5,
       10.0
      ],
-     "texture": "#coop_31"
+     "texture": "#coop_28"
     }
    }
   },
@@ -1106,11 +1100,11 @@
     "north": {
      "uv": [
       0.0,
-      7.0,
+      0.0,
       8.0,
-      8.5
+      1.5
      ],
-     "texture": "#coop_39"
+     "texture": "#coop_33"
     },
     "west": {
      "uv": [
@@ -1119,7 +1113,7 @@
       15.5,
       1.5
      ],
-     "texture": "#coop_18"
+     "texture": "#coop_4"
     },
     "east": {
      "uv": [
@@ -1128,7 +1122,7 @@
       15.5,
       1.5
      ],
-     "texture": "#coop_18"
+     "texture": "#coop_4"
     },
     "up": {
      "uv": [
@@ -1137,7 +1131,7 @@
       8.0,
       15.5
      ],
-     "texture": "#coop_11"
+     "texture": "#coop_8"
     },
     "down": {
      "uv": [
@@ -1146,7 +1140,7 @@
       8.0,
       15.5
      ],
-     "texture": "#coop_11"
+     "texture": "#coop_8"
     }
    }
   },
@@ -1166,11 +1160,11 @@
     "south": {
      "uv": [
       0.0,
-      7.0,
+      0.0,
       8.0,
-      8.5
+      1.5
      ],
-     "texture": "#coop_39"
+     "texture": "#coop_33"
     },
     "west": {
      "uv": [
@@ -1179,7 +1173,7 @@
       15.5,
       1.5
      ],
-     "texture": "#coop_18"
+     "texture": "#coop_4"
     },
     "east": {
      "uv": [
@@ -1188,7 +1182,7 @@
       15.5,
       1.5
      ],
-     "texture": "#coop_18"
+     "texture": "#coop_4"
     },
     "up": {
      "uv": [
@@ -1197,7 +1191,7 @@
       8.0,
       15.5
      ],
-     "texture": "#coop_11"
+     "texture": "#coop_8"
     },
     "down": {
      "uv": [
@@ -1206,7 +1200,7 @@
       8.0,
       15.5
      ],
-     "texture": "#coop_11"
+     "texture": "#coop_8"
     }
    }
   },
@@ -1230,7 +1224,7 @@
       15.5,
       1.5
      ],
-     "texture": "#coop_18"
+     "texture": "#coop_4"
     },
     "south": {
      "uv": [
@@ -1239,16 +1233,16 @@
       15.5,
       1.5
      ],
-     "texture": "#coop_18"
+     "texture": "#coop_4"
     },
     "west": {
      "uv": [
       0.0,
-      7.0,
+      0.0,
       8.0,
-      8.5
+      1.5
      ],
-     "texture": "#coop_39"
+     "texture": "#coop_33"
     },
     "up": {
      "uv": [
@@ -1257,7 +1251,7 @@
       15.5,
       8.0
      ],
-     "texture": "#coop_17"
+     "texture": "#coop_3"
     },
     "down": {
      "uv": [
@@ -1266,7 +1260,7 @@
       15.5,
       8.0
      ],
-     "texture": "#coop_17"
+     "texture": "#coop_3"
     }
    }
   },
@@ -1290,7 +1284,7 @@
       15.5,
       1.5
      ],
-     "texture": "#coop_18"
+     "texture": "#coop_4"
     },
     "south": {
      "uv": [
@@ -1299,16 +1293,16 @@
       15.5,
       1.5
      ],
-     "texture": "#coop_18"
+     "texture": "#coop_4"
     },
     "east": {
      "uv": [
       0.0,
-      7.0,
+      0.0,
       8.0,
-      8.5
+      1.5
      ],
-     "texture": "#coop_39"
+     "texture": "#coop_33"
     },
     "up": {
      "uv": [
@@ -1317,7 +1311,7 @@
       15.5,
       8.0
      ],
-     "texture": "#coop_17"
+     "texture": "#coop_3"
     },
     "down": {
      "uv": [
@@ -1326,7 +1320,7 @@
       15.5,
       8.0
      ],
-     "texture": "#coop_17"
+     "texture": "#coop_3"
     }
    }
   },
@@ -1346,20 +1340,20 @@
     "north": {
      "uv": [
       0.0,
-      12.0,
+      10.25,
       16.0,
-      14.0
+      12.25
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     },
     "west": {
      "uv": [
       0.0,
-      14.0,
+      12.25,
       15.0,
-      16.0
+      14.25
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     },
     "up": {
      "uv": [
@@ -1368,7 +1362,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_10"
+     "texture": "#coop_8"
     },
     "down": {
      "uv": [
@@ -1377,7 +1371,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_16"
+     "texture": "#coop_9"
     }
    }
   },
@@ -1397,11 +1391,11 @@
     "west": {
      "uv": [
       0.0,
-      12.0,
+      10.25,
       16.0,
-      14.0
+      12.25
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     },
     "up": {
      "uv": [
@@ -1419,7 +1413,7 @@
       16.0,
       16.0
      ],
-     "texture": "#coop_3"
+     "texture": "#coop_1"
     }
    }
   },
@@ -1439,20 +1433,20 @@
     "south": {
      "uv": [
       0.0,
-      12.0,
+      10.25,
       16.0,
-      14.0
+      12.25
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     },
     "west": {
      "uv": [
       0.0,
-      14.0,
+      12.25,
       15.0,
-      16.0
+      14.25
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     },
     "up": {
      "uv": [
@@ -1461,7 +1455,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_11"
+     "texture": "#coop_8"
     },
     "down": {
      "uv": [
@@ -1470,7 +1464,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_16"
+     "texture": "#coop_9"
     }
    }
   },
@@ -1490,11 +1484,11 @@
     "north": {
      "uv": [
       0.0,
-      12.0,
+      10.25,
       16.0,
-      14.0
+      12.25
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     },
     "up": {
      "uv": [
@@ -1503,7 +1497,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_12"
+     "texture": "#coop_8"
     },
     "down": {
      "uv": [
@@ -1512,7 +1506,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_16"
+     "texture": "#coop_9"
     }
    }
   },
@@ -1529,15 +1523,6 @@
     16
    ],
    "faces": {
-    "up": {
-     "uv": [
-      0.0,
-      0.0,
-      16.0,
-      16.0
-     ],
-     "texture": "#coop_1"
-    },
     "down": {
      "uv": [
       0.0,
@@ -1545,7 +1530,7 @@
       16.0,
       16.0
      ],
-     "texture": "#coop_3"
+     "texture": "#coop_1"
     }
    }
   },
@@ -1565,11 +1550,11 @@
     "south": {
      "uv": [
       0.0,
-      12.0,
+      10.25,
       16.0,
-      14.0
+      12.25
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     },
     "up": {
      "uv": [
@@ -1578,7 +1563,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_13"
+     "texture": "#coop_8"
     },
     "down": {
      "uv": [
@@ -1587,7 +1572,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_16"
+     "texture": "#coop_9"
     }
    }
   },
@@ -1607,20 +1592,20 @@
     "north": {
      "uv": [
       0.0,
-      12.0,
+      10.25,
       16.0,
-      14.0
+      12.25
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     },
     "east": {
      "uv": [
       0.0,
-      14.0,
+      12.25,
       15.0,
-      16.0
+      14.25
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     },
     "up": {
      "uv": [
@@ -1629,7 +1614,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_14"
+     "texture": "#coop_8"
     },
     "down": {
      "uv": [
@@ -1638,7 +1623,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_16"
+     "texture": "#coop_9"
     }
    }
   },
@@ -1658,11 +1643,11 @@
     "east": {
      "uv": [
       0.0,
-      12.0,
+      10.25,
       16.0,
-      14.0
+      12.25
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     },
     "up": {
      "uv": [
@@ -1671,7 +1656,7 @@
       16.0,
       16.0
      ],
-     "texture": "#coop_2"
+     "texture": "#coop_0"
     },
     "down": {
      "uv": [
@@ -1680,7 +1665,7 @@
       16.0,
       16.0
      ],
-     "texture": "#coop_3"
+     "texture": "#coop_1"
     }
    }
   },
@@ -1700,20 +1685,20 @@
     "south": {
      "uv": [
       0.0,
-      12.0,
+      10.25,
       16.0,
-      14.0
+      12.25
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     },
     "east": {
      "uv": [
       0.0,
-      14.0,
+      12.25,
       15.0,
-      16.0
+      14.25
      ],
-     "texture": "#coop_37"
+     "texture": "#coop_32"
     },
     "up": {
      "uv": [
@@ -1722,7 +1707,7 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_15"
+     "texture": "#coop_8"
     },
     "down": {
      "uv": [
@@ -1731,70 +1716,43 @@
       16.0,
       15.0
      ],
-     "texture": "#coop_16"
+     "texture": "#coop_9"
     }
    }
   },
   {
-   "name": "wall_n_pier0",
+   "name": "wall_n0",
    "from": [
     -13,
     17,
     -14
    ],
    "to": [
-    -9,
+    0,
     32,
     -13
    ],
    "faces": {
     "north": {
      "uv": [
-      12.0,
       0.0,
-      16.0,
+      0.0,
+      13.0,
       15.0
      ],
      "texture": "#coop_24"
-    },
-    "south": {
-     "uv": [
-      12.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_22"
-    },
-    "west": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "east": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
     }
    }
   },
   {
-   "name": "wall_n_pier1",
+   "name": "wall_n1",
    "from": [
-    2,
+    0,
     17,
     -14
    ],
    "to": [
-    14,
+    16,
     32,
     -13
    ],
@@ -1803,365 +1761,89 @@
      "uv": [
       0.0,
       0.0,
-      12.0,
+      16.0,
+      15.0
+     ],
+     "texture": "#coop_11"
+    }
+   }
+  },
+  {
+   "name": "wall_n2",
+   "from": [
+    16,
+    17,
+    -14
+   ],
+   "to": [
+    29,
+    32,
+    -13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      13.0,
       15.0
      ],
      "texture": "#coop_23"
-    },
-    "south": {
-     "uv": [
-      0.0,
-      0.0,
-      12.0,
-      15.0
-     ],
-     "texture": "#coop_22"
-    },
-    "west": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "east": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
     }
    }
   },
   {
-   "name": "wall_n_pier2",
-   "from": [
-    25,
-    17,
-    -14
-   ],
-   "to": [
-    29,
-    32,
-    -13
-   ],
-   "faces": {
-    "north": {
-     "uv": [
-      12.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_23"
-    },
-    "south": {
-     "uv": [
-      12.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_22"
-    },
-    "west": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "east": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    }
-   }
-  },
-  {
-   "name": "wall_n_sill0",
-   "from": [
-    -9,
-    17,
-    -14
-   ],
-   "to": [
-    2,
-    19,
-    -13
-   ],
-   "faces": {
-    "north": {
-     "uv": [
-      0.0,
-      12.0,
-      11.0,
-      14.0
-     ],
-     "texture": "#coop_38"
-    },
-    "south": {
-     "uv": [
-      0.0,
-      10.0,
-      11.0,
-      12.0
-     ],
-     "texture": "#coop_38"
-    },
-    "up": {
-     "uv": [
-      0.0,
-      15.0,
-      11.0,
-      16.0
-     ],
-     "texture": "#coop_7"
-    }
-   }
-  },
-  {
-   "name": "wall_n_lintel0",
-   "from": [
-    -9,
-    28,
-    -14
-   ],
-   "to": [
-    2,
-    32,
-    -13
-   ],
-   "faces": {
-    "north": {
-     "uv": [
-      0.0,
-      8.0,
-      11.0,
-      12.0
-     ],
-     "texture": "#coop_36"
-    },
-    "south": {
-     "uv": [
-      0.0,
-      4.0,
-      11.0,
-      8.0
-     ],
-     "texture": "#coop_36"
-    },
-    "down": {
-     "uv": [
-      0.0,
-      15.0,
-      11.0,
-      16.0
-     ],
-     "texture": "#coop_7"
-    }
-   }
-  },
-  {
-   "name": "wall_n_sill1",
-   "from": [
-    14,
-    17,
-    -14
-   ],
-   "to": [
-    25,
-    19,
-    -13
-   ],
-   "faces": {
-    "north": {
-     "uv": [
-      0.0,
-      14.0,
-      11.0,
-      16.0
-     ],
-     "texture": "#coop_38"
-    },
-    "south": {
-     "uv": [
-      0.0,
-      10.0,
-      11.0,
-      12.0
-     ],
-     "texture": "#coop_38"
-    },
-    "up": {
-     "uv": [
-      0.0,
-      15.0,
-      11.0,
-      16.0
-     ],
-     "texture": "#coop_7"
-    }
-   }
-  },
-  {
-   "name": "wall_n_lintel1",
-   "from": [
-    14,
-    28,
-    -14
-   ],
-   "to": [
-    25,
-    32,
-    -13
-   ],
-   "faces": {
-    "north": {
-     "uv": [
-      0.0,
-      12.0,
-      11.0,
-      16.0
-     ],
-     "texture": "#coop_36"
-    },
-    "south": {
-     "uv": [
-      0.0,
-      4.0,
-      11.0,
-      8.0
-     ],
-     "texture": "#coop_36"
-    },
-    "down": {
-     "uv": [
-      0.0,
-      15.0,
-      11.0,
-      16.0
-     ],
-     "texture": "#coop_7"
-    }
-   }
-  },
-  {
-   "name": "wall_s_pier0",
+   "name": "wall_s0",
    "from": [
     -13,
     17,
     29
    ],
    "to": [
-    -9,
+    0,
     32,
     30
    ],
    "faces": {
-    "north": {
-     "uv": [
-      12.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_22"
-    },
     "south": {
      "uv": [
-      10.0,
       0.0,
-      14.0,
+      0.0,
+      13.0,
       15.0
      ],
-     "texture": "#coop_28"
-    },
-    "west": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "east": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
+     "texture": "#coop_25"
     }
    }
   },
   {
-   "name": "wall_s_pier1",
+   "name": "wall_s1",
    "from": [
-    2,
+    0,
     17,
     29
    ],
    "to": [
-    14,
+    16,
     32,
     30
    ],
    "faces": {
-    "north": {
-     "uv": [
-      0.0,
-      0.0,
-      12.0,
-      15.0
-     ],
-     "texture": "#coop_22"
-    },
     "south": {
      "uv": [
       0.0,
       0.0,
-      12.0,
-      15.0
-     ],
-     "texture": "#coop_24"
-    },
-    "west": {
-     "uv": [
-      15.0,
-      0.0,
       16.0,
       15.0
      ],
-     "texture": "#coop_4"
-    },
-    "east": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
+     "texture": "#coop_12"
     }
    }
   },
   {
-   "name": "wall_s_pier2",
+   "name": "wall_s2",
    "from": [
-    25,
+    16,
     17,
     29
    ],
@@ -2171,629 +1853,11 @@
     30
    ],
    "faces": {
-    "north": {
-     "uv": [
-      12.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_22"
-    },
     "south": {
      "uv": [
       0.0,
       0.0,
-      4.0,
-      15.0
-     ],
-     "texture": "#coop_29"
-    },
-    "west": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "east": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    }
-   }
-  },
-  {
-   "name": "wall_s_sill0",
-   "from": [
-    -9,
-    17,
-    29
-   ],
-   "to": [
-    2,
-    19,
-    30
-   ],
-   "faces": {
-    "north": {
-     "uv": [
-      0.0,
-      10.0,
-      11.0,
-      12.0
-     ],
-     "texture": "#coop_38"
-    },
-    "south": {
-     "uv": [
-      0.0,
-      2.0,
-      11.0,
-      4.0
-     ],
-     "texture": "#coop_39"
-    },
-    "up": {
-     "uv": [
-      0.0,
-      15.0,
-      11.0,
-      16.0
-     ],
-     "texture": "#coop_7"
-    }
-   }
-  },
-  {
-   "name": "wall_s_lintel0",
-   "from": [
-    -9,
-    28,
-    29
-   ],
-   "to": [
-    2,
-    32,
-    30
-   ],
-   "faces": {
-    "north": {
-     "uv": [
-      0.0,
-      4.0,
-      11.0,
-      8.0
-     ],
-     "texture": "#coop_36"
-    },
-    "south": {
-     "uv": [
-      0.0,
-      4.0,
-      11.0,
-      8.0
-     ],
-     "texture": "#coop_37"
-    },
-    "down": {
-     "uv": [
-      0.0,
-      15.0,
-      11.0,
-      16.0
-     ],
-     "texture": "#coop_7"
-    }
-   }
-  },
-  {
-   "name": "wall_s_sill1",
-   "from": [
-    14,
-    17,
-    29
-   ],
-   "to": [
-    25,
-    19,
-    30
-   ],
-   "faces": {
-    "north": {
-     "uv": [
-      0.0,
-      10.0,
-      11.0,
-      12.0
-     ],
-     "texture": "#coop_38"
-    },
-    "south": {
-     "uv": [
-      0.0,
-      0.0,
-      11.0,
-      2.0
-     ],
-     "texture": "#coop_39"
-    },
-    "up": {
-     "uv": [
-      0.0,
-      15.0,
-      11.0,
-      16.0
-     ],
-     "texture": "#coop_7"
-    }
-   }
-  },
-  {
-   "name": "wall_s_lintel1",
-   "from": [
-    14,
-    28,
-    29
-   ],
-   "to": [
-    25,
-    32,
-    30
-   ],
-   "faces": {
-    "north": {
-     "uv": [
-      0.0,
-      4.0,
-      11.0,
-      8.0
-     ],
-     "texture": "#coop_36"
-    },
-    "south": {
-     "uv": [
-      0.0,
-      0.0,
-      11.0,
-      4.0
-     ],
-     "texture": "#coop_37"
-    },
-    "down": {
-     "uv": [
-      0.0,
-      15.0,
-      11.0,
-      16.0
-     ],
-     "texture": "#coop_7"
-    }
-   }
-  },
-  {
-   "name": "wall_w_pier0",
-   "from": [
-    -13,
-    17,
-    -14
-   ],
-   "to": [
-    -12,
-    32,
-    -9
-   ],
-   "faces": {
-    "north": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "south": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "west": {
-     "uv": [
-      0.0,
-      0.0,
-      5.0,
-      15.0
-     ],
-     "texture": "#coop_28"
-    },
-    "east": {
-     "uv": [
-      10.0,
-      0.0,
-      15.0,
-      15.0
-     ],
-     "texture": "#coop_25"
-    }
-   }
-  },
-  {
-   "name": "wall_w_pier1",
-   "from": [
-    -13,
-    17,
-    3
-   ],
-   "to": [
-    -12,
-    32,
-    13
-   ],
-   "faces": {
-    "north": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "south": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "west": {
-     "uv": [
-      0.0,
-      0.0,
-      10.0,
-      15.0
-     ],
-     "texture": "#coop_27"
-    },
-    "east": {
-     "uv": [
-      0.0,
-      0.0,
-      10.0,
-      15.0
-     ],
-     "texture": "#coop_25"
-    }
-   }
-  },
-  {
-   "name": "wall_w_pier2",
-   "from": [
-    -13,
-    17,
-    25
-   ],
-   "to": [
-    -12,
-    32,
-    30
-   ],
-   "faces": {
-    "north": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "south": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "west": {
-     "uv": [
-      5.0,
-      0.0,
-      10.0,
-      15.0
-     ],
-     "texture": "#coop_28"
-    },
-    "east": {
-     "uv": [
-      10.0,
-      0.0,
-      15.0,
-      15.0
-     ],
-     "texture": "#coop_25"
-    }
-   }
-  },
-  {
-   "name": "wall_w_sill0",
-   "from": [
-    -13,
-    17,
-    -9
-   ],
-   "to": [
-    -12,
-    19,
-    3
-   ],
-   "faces": {
-    "west": {
-     "uv": [
-      0.0,
-      8.0,
-      12.0,
-      10.0
-     ],
-     "texture": "#coop_38"
-    },
-    "east": {
-     "uv": [
-      0.0,
-      0.0,
-      12.0,
-      2.0
-     ],
-     "texture": "#coop_38"
-    },
-    "up": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      12.0
-     ],
-     "texture": "#coop_6"
-    }
-   }
-  },
-  {
-   "name": "wall_w_lintel0",
-   "from": [
-    -13,
-    28,
-    -9
-   ],
-   "to": [
-    -12,
-    32,
-    3
-   ],
-   "faces": {
-    "west": {
-     "uv": [
-      0.0,
-      0.0,
-      12.0,
-      4.0
-     ],
-     "texture": "#coop_36"
-    },
-    "east": {
-     "uv": [
-      0.0,
-      0.0,
-      12.0,
-      4.0
-     ],
-     "texture": "#coop_35"
-    },
-    "down": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      12.0
-     ],
-     "texture": "#coop_6"
-    }
-   }
-  },
-  {
-   "name": "wall_w_sill1",
-   "from": [
-    -13,
-    17,
-    13
-   ],
-   "to": [
-    -12,
-    19,
-    25
-   ],
-   "faces": {
-    "west": {
-     "uv": [
-      0.0,
-      6.0,
-      12.0,
-      8.0
-     ],
-     "texture": "#coop_38"
-    },
-    "east": {
-     "uv": [
-      0.0,
-      0.0,
-      12.0,
-      2.0
-     ],
-     "texture": "#coop_38"
-    },
-    "up": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      12.0
-     ],
-     "texture": "#coop_6"
-    }
-   }
-  },
-  {
-   "name": "wall_w_lintel1",
-   "from": [
-    -13,
-    28,
-    13
-   ],
-   "to": [
-    -12,
-    32,
-    25
-   ],
-   "faces": {
-    "west": {
-     "uv": [
-      0.0,
-      12.0,
-      12.0,
-      16.0
-     ],
-     "texture": "#coop_35"
-    },
-    "east": {
-     "uv": [
-      0.0,
-      0.0,
-      12.0,
-      4.0
-     ],
-     "texture": "#coop_35"
-    },
-    "down": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      12.0
-     ],
-     "texture": "#coop_6"
-    }
-   }
-  },
-  {
-   "name": "wall_e_pier0",
-   "from": [
-    28,
-    17,
-    -14
-   ],
-   "to": [
-    29,
-    32,
-    -9
-   ],
-   "faces": {
-    "north": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "south": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "west": {
-     "uv": [
-      10.0,
-      0.0,
-      15.0,
-      15.0
-     ],
-     "texture": "#coop_25"
-    },
-    "east": {
-     "uv": [
-      10.0,
-      0.0,
-      15.0,
-      15.0
-     ],
-     "texture": "#coop_27"
-    }
-   }
-  },
-  {
-   "name": "wall_e_pier1",
-   "from": [
-    28,
-    17,
-    3
-   ],
-   "to": [
-    29,
-    32,
-    13
-   ],
-   "faces": {
-    "north": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "south": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "west": {
-     "uv": [
-      0.0,
-      0.0,
-      10.0,
-      15.0
-     ],
-     "texture": "#coop_25"
-    },
-    "east": {
-     "uv": [
-      0.0,
-      0.0,
-      10.0,
+      13.0,
       15.0
      ],
      "texture": "#coop_26"
@@ -2801,11 +1865,131 @@
    }
   },
   {
-   "name": "wall_e_pier2",
+   "name": "wall_w0",
+   "from": [
+    -13,
+    17,
+    -14
+   ],
+   "to": [
+    -12,
+    32,
+    0
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0.0,
+      0.0,
+      14.0,
+      15.0
+     ],
+     "texture": "#coop_21"
+    }
+   }
+  },
+  {
+   "name": "wall_w1",
+   "from": [
+    -13,
+    17,
+    0
+   ],
+   "to": [
+    -12,
+    32,
+    16
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0.0,
+      0.0,
+      16.0,
+      15.0
+     ],
+     "texture": "#coop_13"
+    }
+   }
+  },
+  {
+   "name": "wall_w2",
+   "from": [
+    -13,
+    17,
+    16
+   ],
+   "to": [
+    -12,
+    32,
+    30
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      0.0,
+      0.0,
+      14.0,
+      15.0
+     ],
+     "texture": "#coop_22"
+    }
+   }
+  },
+  {
+   "name": "wall_e0",
    "from": [
     28,
     17,
-    25
+    -14
+   ],
+   "to": [
+    29,
+    32,
+    0
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0.0,
+      0.0,
+      14.0,
+      15.0
+     ],
+     "texture": "#coop_20"
+    }
+   }
+  },
+  {
+   "name": "wall_e1",
+   "from": [
+    28,
+    17,
+    0
+   ],
+   "to": [
+    29,
+    32,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0.0,
+      0.0,
+      16.0,
+      15.0
+     ],
+     "texture": "#coop_10"
+    }
+   }
+  },
+  {
+   "name": "wall_e2",
+   "from": [
+    28,
+    17,
+    16
    ],
    "to": [
     29,
@@ -2813,209 +1997,14 @@
     30
    ],
    "faces": {
-    "north": {
+    "east": {
      "uv": [
-      15.0,
       0.0,
-      16.0,
+      0.0,
+      14.0,
       15.0
      ],
-     "texture": "#coop_4"
-    },
-    "south": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      15.0
-     ],
-     "texture": "#coop_4"
-    },
-    "west": {
-     "uv": [
-      10.0,
-      0.0,
-      15.0,
-      15.0
-     ],
-     "texture": "#coop_25"
-    },
-    "east": {
-     "uv": [
-      10.0,
-      0.0,
-      15.0,
-      15.0
-     ],
-     "texture": "#coop_26"
-    }
-   }
-  },
-  {
-   "name": "wall_e_sill0",
-   "from": [
-    28,
-    17,
-    -9
-   ],
-   "to": [
-    29,
-    19,
-    3
-   ],
-   "faces": {
-    "west": {
-     "uv": [
-      0.0,
-      0.0,
-      12.0,
-      2.0
-     ],
-     "texture": "#coop_38"
-    },
-    "east": {
-     "uv": [
-      0.0,
-      2.0,
-      12.0,
-      4.0
-     ],
-     "texture": "#coop_38"
-    },
-    "up": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      12.0
-     ],
-     "texture": "#coop_6"
-    }
-   }
-  },
-  {
-   "name": "wall_e_lintel0",
-   "from": [
-    28,
-    28,
-    -9
-   ],
-   "to": [
-    29,
-    32,
-    3
-   ],
-   "faces": {
-    "west": {
-     "uv": [
-      0.0,
-      0.0,
-      12.0,
-      4.0
-     ],
-     "texture": "#coop_35"
-    },
-    "east": {
-     "uv": [
-      0.0,
-      4.0,
-      12.0,
-      8.0
-     ],
-     "texture": "#coop_35"
-    },
-    "down": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      12.0
-     ],
-     "texture": "#coop_6"
-    }
-   }
-  },
-  {
-   "name": "wall_e_sill1",
-   "from": [
-    28,
-    17,
-    13
-   ],
-   "to": [
-    29,
-    19,
-    25
-   ],
-   "faces": {
-    "west": {
-     "uv": [
-      0.0,
-      0.0,
-      12.0,
-      2.0
-     ],
-     "texture": "#coop_38"
-    },
-    "east": {
-     "uv": [
-      0.0,
-      4.0,
-      12.0,
-      6.0
-     ],
-     "texture": "#coop_38"
-    },
-    "up": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      12.0
-     ],
-     "texture": "#coop_6"
-    }
-   }
-  },
-  {
-   "name": "wall_e_lintel1",
-   "from": [
-    28,
-    28,
-    13
-   ],
-   "to": [
-    29,
-    32,
-    25
-   ],
-   "faces": {
-    "west": {
-     "uv": [
-      0.0,
-      0.0,
-      12.0,
-      4.0
-     ],
-     "texture": "#coop_35"
-    },
-    "east": {
-     "uv": [
-      0.0,
-      8.0,
-      12.0,
-      12.0
-     ],
-     "texture": "#coop_35"
-    },
-    "down": {
-     "uv": [
-      15.0,
-      0.0,
-      16.0,
-      12.0
-     ],
-     "texture": "#coop_6"
+     "texture": "#coop_19"
     }
    }
   },
@@ -3034,39 +2023,39 @@
    "faces": {
     "north": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     },
     "south": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     },
     "west": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     },
     "east": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     }
    }
   },
@@ -3085,39 +2074,39 @@
    "faces": {
     "north": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     },
     "south": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     },
     "west": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     },
     "east": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     }
    }
   },
@@ -3136,39 +2125,39 @@
    "faces": {
     "north": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     },
     "south": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     },
     "west": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     },
     "east": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     }
    }
   },
@@ -3187,39 +2176,39 @@
    "faces": {
     "north": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     },
     "south": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     },
     "west": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     },
     "east": {
      "uv": [
-      4.0,
+      13.0,
       0.0,
-      7.0,
+      16.0,
       15.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_23"
     }
    }
   },
@@ -3243,7 +2232,7 @@
       11.0,
       7.5
      ],
-     "texture": "#coop_33"
+     "texture": "#coop_30"
     },
     "west": {
      "uv": [
@@ -3252,7 +2241,7 @@
       16.0,
       7.5
      ],
-     "texture": "#coop_17"
+     "texture": "#coop_3"
     },
     "east": {
      "uv": [
@@ -3261,7 +2250,7 @@
       16.0,
       7.5
      ],
-     "texture": "#coop_17"
+     "texture": "#coop_3"
     },
     "up": {
      "uv": [
@@ -3270,7 +2259,7 @@
       11.0,
       16.0
      ],
-     "texture": "#coop_10"
+     "texture": "#coop_7"
     },
     "down": {
      "uv": [
@@ -3279,7 +2268,7 @@
       11.0,
       16.0
      ],
-     "texture": "#coop_10"
+     "texture": "#coop_7"
     }
    }
   },
@@ -3303,7 +2292,7 @@
       12.0,
       15.75
      ],
-     "texture": "#coop_9"
+     "texture": "#coop_6"
     },
     "south": {
      "uv": [
@@ -3312,25 +2301,25 @@
       12.0,
       15.75
      ],
-     "texture": "#coop_9"
+     "texture": "#coop_6"
     },
     "west": {
      "uv": [
-      11.0,
-      15.0,
-      11.5,
-      15.75
+      15.5,
+      0.0,
+      16.0,
+      0.75
      ],
-     "texture": "#coop_7"
+     "texture": "#coop_4"
     },
     "east": {
      "uv": [
-      11.0,
-      15.0,
-      11.5,
-      15.75
+      15.5,
+      0.0,
+      16.0,
+      0.75
      ],
-     "texture": "#coop_7"
+     "texture": "#coop_4"
     },
     "up": {
      "uv": [
@@ -3339,7 +2328,7 @@
       12.0,
       15.5
      ],
-     "texture": "#coop_10"
+     "texture": "#coop_7"
     },
     "down": {
      "uv": [
@@ -3348,7 +2337,7 @@
       12.0,
       15.5
      ],
-     "texture": "#coop_10"
+     "texture": "#coop_7"
     }
    }
   },
@@ -3372,7 +2361,7 @@
       12.0,
       15.75
      ],
-     "texture": "#coop_9"
+     "texture": "#coop_6"
     },
     "south": {
      "uv": [
@@ -3381,25 +2370,25 @@
       12.0,
       15.75
      ],
-     "texture": "#coop_9"
+     "texture": "#coop_6"
     },
     "west": {
      "uv": [
-      11.0,
-      15.0,
-      11.5,
-      15.75
+      15.5,
+      0.0,
+      16.0,
+      0.75
      ],
-     "texture": "#coop_7"
+     "texture": "#coop_4"
     },
     "east": {
      "uv": [
-      11.0,
-      15.0,
-      11.5,
-      15.75
+      15.5,
+      0.0,
+      16.0,
+      0.75
      ],
-     "texture": "#coop_7"
+     "texture": "#coop_4"
     },
     "up": {
      "uv": [
@@ -3408,7 +2397,7 @@
       12.0,
       15.5
      ],
-     "texture": "#coop_10"
+     "texture": "#coop_7"
     },
     "down": {
      "uv": [
@@ -3417,7 +2406,7 @@
       12.0,
       15.5
      ],
-     "texture": "#coop_10"
+     "texture": "#coop_7"
     }
    }
   },
@@ -3441,7 +2430,7 @@
       12.0,
       15.75
      ],
-     "texture": "#coop_9"
+     "texture": "#coop_6"
     },
     "south": {
      "uv": [
@@ -3450,25 +2439,25 @@
       12.0,
       15.75
      ],
-     "texture": "#coop_9"
+     "texture": "#coop_6"
     },
     "west": {
      "uv": [
-      11.0,
-      15.0,
-      11.5,
-      15.75
+      15.5,
+      0.0,
+      16.0,
+      0.75
      ],
-     "texture": "#coop_7"
+     "texture": "#coop_4"
     },
     "east": {
      "uv": [
-      11.0,
-      15.0,
-      11.5,
-      15.75
+      15.5,
+      0.0,
+      16.0,
+      0.75
      ],
-     "texture": "#coop_7"
+     "texture": "#coop_4"
     },
     "up": {
      "uv": [
@@ -3477,7 +2466,7 @@
       12.0,
       15.5
      ],
-     "texture": "#coop_10"
+     "texture": "#coop_7"
     },
     "down": {
      "uv": [
@@ -3486,7 +2475,7 @@
       12.0,
       15.5
      ],
-     "texture": "#coop_10"
+     "texture": "#coop_7"
     }
    }
   },
@@ -3510,7 +2499,7 @@
       12.0,
       15.75
      ],
-     "texture": "#coop_9"
+     "texture": "#coop_6"
     },
     "south": {
      "uv": [
@@ -3519,25 +2508,25 @@
       12.0,
       15.75
      ],
-     "texture": "#coop_9"
+     "texture": "#coop_6"
     },
     "west": {
      "uv": [
-      11.0,
-      15.0,
-      11.5,
-      15.75
+      15.5,
+      0.0,
+      16.0,
+      0.75
      ],
-     "texture": "#coop_7"
+     "texture": "#coop_4"
     },
     "east": {
      "uv": [
-      11.0,
-      15.0,
-      11.5,
-      15.75
+      15.5,
+      0.0,
+      16.0,
+      0.75
      ],
-     "texture": "#coop_7"
+     "texture": "#coop_4"
     },
     "up": {
      "uv": [
@@ -3546,7 +2535,7 @@
       12.0,
       15.5
      ],
-     "texture": "#coop_10"
+     "texture": "#coop_7"
     },
     "down": {
      "uv": [
@@ -3555,7 +2544,7 @@
       12.0,
       15.5
      ],
-     "texture": "#coop_10"
+     "texture": "#coop_7"
     }
    }
   },
@@ -3574,21 +2563,21 @@
    "faces": {
     "north": {
      "uv": [
-      11.0,
-      15.0,
-      11.5,
-      15.75
+      15.5,
+      0.0,
+      16.0,
+      0.75
      ],
-     "texture": "#coop_7"
+     "texture": "#coop_4"
     },
     "south": {
      "uv": [
-      11.0,
-      15.0,
-      11.5,
-      15.75
+      15.5,
+      0.0,
+      16.0,
+      0.75
      ],
-     "texture": "#coop_7"
+     "texture": "#coop_4"
     },
     "west": {
      "uv": [
@@ -3597,7 +2586,7 @@
       13.0,
       15.75
      ],
-     "texture": "#coop_8"
+     "texture": "#coop_5"
     },
     "east": {
      "uv": [
@@ -3606,7 +2595,7 @@
       13.0,
       15.75
      ],
-     "texture": "#coop_8"
+     "texture": "#coop_5"
     },
     "up": {
      "uv": [
@@ -3615,7 +2604,7 @@
       15.5,
       13.0
      ],
-     "texture": "#coop_5"
+     "texture": "#coop_2"
     },
     "down": {
      "uv": [
@@ -3624,7 +2613,7 @@
       15.5,
       13.0
      ],
-     "texture": "#coop_5"
+     "texture": "#coop_2"
     }
    }
   },
@@ -3643,21 +2632,21 @@
    "faces": {
     "north": {
      "uv": [
-      11.0,
-      15.0,
-      11.5,
-      15.75
+      15.5,
+      0.0,
+      16.0,
+      0.75
      ],
-     "texture": "#coop_7"
+     "texture": "#coop_4"
     },
     "south": {
      "uv": [
-      11.0,
-      15.0,
-      11.5,
-      15.75
+      15.5,
+      0.0,
+      16.0,
+      0.75
      ],
-     "texture": "#coop_7"
+     "texture": "#coop_4"
     },
     "west": {
      "uv": [
@@ -3666,7 +2655,7 @@
       13.0,
       15.75
      ],
-     "texture": "#coop_8"
+     "texture": "#coop_5"
     },
     "east": {
      "uv": [
@@ -3675,7 +2664,7 @@
       13.0,
       15.75
      ],
-     "texture": "#coop_8"
+     "texture": "#coop_5"
     },
     "up": {
      "uv": [
@@ -3684,7 +2673,7 @@
       15.5,
       13.0
      ],
-     "texture": "#coop_5"
+     "texture": "#coop_2"
     },
     "down": {
      "uv": [
@@ -3693,7 +2682,7 @@
       15.5,
       13.0
      ],
-     "texture": "#coop_5"
+     "texture": "#coop_2"
     }
    }
   },
@@ -3712,30 +2701,30 @@
    "faces": {
     "north": {
      "uv": [
-      12.0,
       8.0,
-      15.0,
-      11.0
+      4.0,
+      11.0,
+      7.0
      ],
-     "texture": "#coop_35"
+     "texture": "#coop_32"
     },
     "south": {
      "uv": [
-      12.0,
       8.0,
-      15.0,
-      11.0
+      4.0,
+      11.0,
+      7.0
      ],
-     "texture": "#coop_35"
+     "texture": "#coop_32"
     },
     "west": {
      "uv": [
-      11.0,
+      3.0,
       4.0,
-      16.0,
+      8.0,
       7.0
      ],
-     "texture": "#coop_36"
+     "texture": "#coop_32"
     },
     "up": {
      "uv": [
@@ -3744,7 +2733,7 @@
       3.0,
       16.0
      ],
-     "texture": "#coop_32"
+     "texture": "#coop_29"
     }
    }
   },
@@ -3763,30 +2752,30 @@
    "faces": {
     "north": {
      "uv": [
-      12.0,
       0.0,
-      15.0,
-      2.75
+      7.5,
+      3.0,
+      10.25
      ],
-     "texture": "#coop_36"
+     "texture": "#coop_32"
     },
     "south": {
      "uv": [
-      12.0,
       0.0,
-      15.0,
-      2.75
+      7.5,
+      3.0,
+      10.25
      ],
-     "texture": "#coop_36"
+     "texture": "#coop_32"
     },
     "west": {
      "uv": [
-      12.0,
-      12.0,
-      16.0,
-      14.75
+      11.0,
+      4.0,
+      15.0,
+      6.75
      ],
-     "texture": "#coop_35"
+     "texture": "#coop_32"
     },
     "up": {
      "uv": [
@@ -3795,7 +2784,7 @@
       15.0,
       4.0
      ],
-     "texture": "#coop_35"
+     "texture": "#coop_32"
     }
    }
   },
@@ -3814,21 +2803,21 @@
    "faces": {
     "east": {
      "uv": [
-      0.0,
-      4.0,
-      13.0,
-      5.5
+      3.0,
+      7.5,
+      16.0,
+      9.0
      ],
-     "texture": "#coop_39"
+     "texture": "#coop_32"
     },
     "up": {
      "uv": [
-      7.0,
+      13.0,
       0.0,
-      10.0,
+      16.0,
       13.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_24"
     }
    }
   },
@@ -3852,7 +2841,7 @@
       13.0,
       15.75
      ],
-     "texture": "#coop_8"
+     "texture": "#coop_5"
     },
     "east": {
      "uv": [
@@ -3861,7 +2850,7 @@
       13.0,
       15.75
      ],
-     "texture": "#coop_8"
+     "texture": "#coop_5"
     },
     "up": {
      "uv": [
@@ -3870,7 +2859,7 @@
       15.5,
       13.0
      ],
-     "texture": "#coop_5"
+     "texture": "#coop_2"
     }
    }
   },
@@ -3890,20 +2879,20 @@
     "east": {
      "uv": [
       0.0,
-      5.5,
+      14.25,
       12.0,
-      7.0
+      15.75
      ],
-     "texture": "#coop_39"
+     "texture": "#coop_32"
     },
     "up": {
      "uv": [
-      10.0,
-      0.0,
       13.0,
+      0.0,
+      16.0,
       12.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_25"
     }
    }
   },
@@ -3927,7 +2916,7 @@
       12.0,
       15.75
      ],
-     "texture": "#coop_9"
+     "texture": "#coop_6"
     },
     "east": {
      "uv": [
@@ -3936,7 +2925,7 @@
       12.0,
       15.75
      ],
-     "texture": "#coop_9"
+     "texture": "#coop_6"
     },
     "up": {
      "uv": [
@@ -3945,7 +2934,7 @@
       16.0,
       12.0
      ],
-     "texture": "#coop_5"
+     "texture": "#coop_2"
     }
    }
   },
@@ -3964,21 +2953,21 @@
    "faces": {
     "east": {
      "uv": [
-      0.0,
-      4.0,
-      13.0,
-      5.5
+      3.0,
+      7.5,
+      16.0,
+      9.0
      ],
-     "texture": "#coop_39"
+     "texture": "#coop_32"
     },
     "up": {
      "uv": [
-      7.0,
+      13.0,
       0.0,
-      10.0,
+      16.0,
       13.0
      ],
-     "texture": "#coop_29"
+     "texture": "#coop_24"
     }
    }
   },
@@ -4002,7 +2991,7 @@
       13.0,
       15.75
      ],
-     "texture": "#coop_8"
+     "texture": "#coop_5"
     },
     "east": {
      "uv": [
@@ -4011,7 +3000,7 @@
       13.0,
       15.75
      ],
-     "texture": "#coop_8"
+     "texture": "#coop_5"
     },
     "up": {
      "uv": [
@@ -4020,7 +3009,7 @@
       15.5,
       13.0
      ],
-     "texture": "#coop_5"
+     "texture": "#coop_2"
     }
    }
   },
@@ -4044,7 +3033,7 @@
       6.0,
       16.0
      ],
-     "texture": "#coop_32"
+     "texture": "#coop_29"
     },
     "south": {
      "uv": [
@@ -4053,7 +3042,7 @@
       9.0,
       16.0
      ],
-     "texture": "#coop_32"
+     "texture": "#coop_29"
     },
     "east": {
      "uv": [
@@ -4062,16 +3051,16 @@
       16.0,
       5.0
      ],
-     "texture": "#coop_31"
+     "texture": "#coop_28"
     },
     "up": {
      "uv": [
-      12.0,
+      0.0,
       4.0,
-      15.0,
+      3.0,
       7.5
      ],
-     "texture": "#coop_35"
+     "texture": "#coop_32"
     }
    }
   },
@@ -4095,7 +3084,7 @@
       9.0,
       16.0
      ],
-     "texture": "#coop_32"
+     "texture": "#coop_29"
     },
     "south": {
      "uv": [
@@ -4104,7 +3093,7 @@
       6.0,
       16.0
      ],
-     "texture": "#coop_32"
+     "texture": "#coop_29"
     },
     "east": {
      "uv": [
@@ -4113,16 +3102,16 @@
       16.0,
       5.0
      ],
-     "texture": "#coop_31"
+     "texture": "#coop_28"
     },
     "up": {
      "uv": [
-      12.0,
+      0.0,
       4.0,
-      15.0,
+      3.0,
       7.5
      ],
-     "texture": "#coop_35"
+     "texture": "#coop_32"
     }
    }
   }

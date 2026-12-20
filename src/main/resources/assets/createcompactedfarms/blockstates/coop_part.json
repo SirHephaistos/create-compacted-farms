@@ -1,7 +1,19 @@
 {
- "variants": {
-  "": {
-   "model": "createcompactedfarms:block/coop_part"
+ "multipart": [
+  {
+   "apply": {
+    "model": "createcompactedfarms:block/coop_part"
+   }
+  },
+  {
+   "when": {
+    "x": "1",
+    "y": "2",
+    "z": "1"
+   },
+   "apply": {
+    "model": "createcompactedfarms:block/compacted_coop/upper"
+   }
   }
- }
+ ]
 }

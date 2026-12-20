@@ -349,7 +349,7 @@ public class CoopBlockEntity extends KineticBlockEntity {
 	@Override
 	protected AABB createRenderBoundingBox() {
 		BlockPos p = getBlockPos();
-		return new AABB(p.getX() - 1, p.getY() - 1, p.getZ() - 1, p.getX() + 2, p.getY() + CoopShape.HEIGHT + 1, p.getZ() + 2);
+		return new AABB(p.getX() - 1, p.getY(), p.getZ() - 1, p.getX() + 2, p.getY() + CoopShape.HEIGHT, p.getZ() + 2);
 	}
 
 	private static ListTag writeSlots(List<Slot> slots) {

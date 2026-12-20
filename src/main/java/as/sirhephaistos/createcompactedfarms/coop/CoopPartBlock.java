@@ -58,7 +58,13 @@ public class CoopPartBlock extends Block implements IProxyHoveringInformation {
 
 	@Override
 	public RenderShape getRenderShape(BlockState state) {
-		return RenderShape.INVISIBLE;
+		// One part carries upper.json as its block model so the upper half is meshed with the chunk; the rest are invisible.
+		return isUpperAnchor(state) ? RenderShape.MODEL : RenderShape.INVISIBLE;
+	}
+
+	public static boolean isUpperAnchor(BlockState state) {
+		return state.getValue(X) == CoopShapeConstants.UPPER_PART_X && state.getValue(Y) == CoopShapeConstants.UPPER_PART_Y
+				&& state.getValue(Z) == CoopShapeConstants.UPPER_PART_Z;
 	}
 
 	@Override

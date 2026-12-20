@@ -16,6 +16,13 @@ feed into any part of it, or pull products out of any part.
 | `minRpm` | 32 | minimum speed. Rates are given at this speed; the farm runs faster up to x2 at twice this speed |
 | `stress` | 8 | stress impact per RPM (read at startup) |
 | `bufferSize` | 64 | total items (all products together) held inside; production stops when full |
+| `animations` | true | client: draw the moving parts (collector, belt, needle, vane). `false` leaves only the static model and the counter |
+| `animationDistance` | 24 | client: moving parts are drawn only within this many blocks of the camera |
+| `renderBeltItems` | false | client: draw the products riding the belt (costs one item render per egg, per coop, per frame) |
+
+The counter on the gauge is drawn within 16 blocks. Everything static is an ordinary block model, meshed with the chunk.
+A built-in resource pack, **Compacted Farms: 64x**, halves the coop textures (128 to 64 px); enable it in the Resource
+Packs menu. Regenerate it after art changes with `python tools/gen_texture_pack_64.py`.
 
 ## Datapacks
 

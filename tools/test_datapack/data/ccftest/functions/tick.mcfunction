@@ -19,3 +19,7 @@ execute as @a[tag=ccf_init,scores={ccf_t=2525}] run tp @s 2.5 5 2.5
 execute as @a[tag=ccf_init,scores={ccf_t=2535}] run function ccftest:replace
 execute as @a[tag=ccf_init,scores={ccf_t=2560}] run function ccftest:remove
 execute as @a[tag=ccf_init,scores={ccf_t=2600}] run function ccftest:report
+execute as @a[tag=ccf_init,scores={ccf_t=2700}] run function ccftest:bench
+execute as @a[tag=ccf_init,scores={ccf_t=2720}] run function ccftest:bench_view
+execute as @a[tag=ccf_init,scores={ccf_t=3320}] run function ccftest:bench_away
+execute as @a[tag=ccf_init,scores={ccf_t=3920}] run function ccftest:bench_end

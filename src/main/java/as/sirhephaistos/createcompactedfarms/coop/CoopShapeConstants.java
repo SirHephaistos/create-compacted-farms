@@ -10,6 +10,8 @@ public final class CoopShapeConstants {
 	// ---- static model halves ----
 	/** block.json holds the lower two layers (y 0..32); upper.json is modelled in y 0..32 and drawn this much higher. */
 	public static final float UPPER_OFFSET_Y = 32;
+	/** The part cell whose block model is upper.json (chunk-meshed, not drawn per frame): centre column, 2 blocks up. */
+	public static final int UPPER_PART_X = CoopShape.CX, UPPER_PART_Y = 2, UPPER_PART_Z = CoopShape.CZ;
 
 	// ---- collector (paddle wheel at the shaft entry): turns with the shaft, always ----
 	public static final float COLLECTOR_PIVOT_X = 8, COLLECTOR_PIVOT_Z = 8;
@@ -35,23 +37,6 @@ public final class CoopShapeConstants {
 	/** Travel is +Z, which subtracts from V: -1. */
 	public static final float BELT_SCROLL_SIGN = -1;
 
-	// ---- hens: hen_body.json and hen_head.json are modelled once, feet centred on HEN_MODEL, facing north ----
-	public static final float HEN_MODEL_X = 0, HEN_MODEL_Y = 0, HEN_MODEL_Z = 0;
-	/** Neck joint the head pecks around (model frame, rotation about the X axis). */
-	public static final float HEN_HEAD_PIVOT_X = 0, HEN_HEAD_PIVOT_Y = 5.25F, HEN_HEAD_PIVOT_Z = -1.75F;
-	/** Nest spots: x, y, z of the feet centre and yaw in degrees clockwise from north (90 = facing east). One hen per spot up to the animal count. */
-	public static final float[][] HEN_SPOTS = {
-			{-6.5F, 17, -9.5F, 0}, {-0.5F, 17, -9.5F, 340}, {16.5F, 17, -9.5F, 15}, {22.5F, 17, -9.5F, 0},
-			{-3.5F, 17, 25.5F, 180}, {19.5F, 17, 25.5F, 190}, {-8.5F, 17, -3, 270}, {-8.5F, 17, 19, 280},
-			{24.5F, 17, -3, 90}, {24.5F, 17, 19, 80}, {8, 34, -9.5F, 0}};
-	/** Peck: max head pitch in degrees and ticks of one peck. */
-	public static final float HEN_PECK_DEG = 45, HEN_PECK_TICKS = 8;
-	/** Max idle bob in pixels and max turn either side of the spot's yaw, in degrees. */
-	public static final float HEN_BOB_PX = 0.3F, HEN_TURN_DEG = 35;
-	/** Looping walk along the window: half-amplitude in pixels and phase speed (radians per paced tick). */
-	public static final float HEN_WALK_PX = 1.5F, HEN_WALK_SPEED = 0.05F;
-	/** Vanilla chicken model drawn at each spot (feet on the spot): scale, and length of an occasional wing-flap burst. */
-	public static final float CHICKEN_SCALE = 0.65F, CHICKEN_FLAP_TICKS = 20;
 
 	// ---- gauge needle: rotates about the Z axis (gauge faces north) from MIN (empty) to MAX (full) ----
 	/** Pivot in controller-frame pixels (y may exceed 32). */
@@ -66,7 +51,7 @@ public final class CoopShapeConstants {
 	public static final float DISPLAY_X0 = 3, DISPLAY_X1 = 7.5F, DISPLAY_Y0 = 22.75F, DISPLAY_Y1 = 25.75F, DISPLAY_Z = -14.5F;
 	/** Fraction of the rectangle the text may fill, text colour and glow outline colour (ARGB). */
 	public static final float DISPLAY_FILL = 0.85F;
-	public static final int DISPLAY_COLOR = 0xFFFFB030, DISPLAY_GLOW = 0xFF4A1E00;
+	public static final int DISPLAY_COLOR = 0xFFFFB030;
 
 	// ---- weather vane (optional vane.json, modelled in the upper frame like upper.json): spins slowly, always ----
 	public static final float VANE_PIVOT_X = 8, VANE_PIVOT_Z = 8;
