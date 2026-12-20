@@ -7,9 +7,10 @@ execute as @a[tag=ccf_init,scores={ccf_t=40}] run function ccftest:hopper
 execute as @a[tag=ccf_init,scores={ccf_t=80}] run ccf status 2 5 2
 execute as @a[tag=ccf_init,scores={ccf_t=90}] run function ccftest:autofeed
 execute as @a[tag=ccf_init,scores={ccf_t=100}] run function ccftest:measure
-execute as @a[tag=ccf_init,scores={ccf_t=110}] run tp @s 2.5 4 -1.0 0 12
-execute as @a[tag=ccf_init,scores={ccf_t=400}] run function ccftest:ponder
-execute as @a[tag=ccf_init,scores={ccf_t=900}] run tp @s -3.5 4 -3.5 -45 20
+execute as @a[tag=ccf_init,scores={ccf_t=110}] run tp @s 2.5 4 -2.5 0 -22
+execute as @a[tag=ccf_init,scores={ccf_t=200}] run item replace entity @s armor.head with air
+execute as @a[tag=ccf_init,scores={ccf_t=200}] run tp @s 7.0 4 0.5 60 -8
+execute as @a[tag=ccf_init,scores={ccf_t=700}] run tp @s 6.2 4.4 3.6 90 8
 execute as @a[tag=ccf_init,scores={ccf_t=1300}] run function ccftest:measure
 execute as @a[tag=ccf_init,scores={ccf_t=2500}] run function ccftest:measure
 execute as @a[tag=ccf_init,scores={ccf_t=2490}] run ccf mspt

@@ -19,8 +19,8 @@ import org.jetbrains.annotations.Nullable;
 import java.util.List;
 
 /**
- * Places the controller at the targeted position and the 17 invisible parts around and above it. Refused, without
- * using the item, when any of the 18 positions is taken. Animals stored in BlockEntityTag survive breaking.
+ * Places the controller at the targeted position and the 35 invisible parts around and above it. Refused, without
+ * using the item, when any of the 36 positions is taken. Animals stored in BlockEntityTag survive breaking.
  */
 public class CoopItem extends BlockItem {
 	private final CoopBlock coop;
@@ -30,7 +30,7 @@ public class CoopItem extends BlockItem {
 		this.coop = block;
 	}
 
-	/** True when all 18 cells around this controller position are replaceable and free of entities. */
+	/** True when all 36 cells around this controller position are replaceable and free of entities. */
 	public static boolean hasRoom(Level level, BlockPos controller, BlockPlaceContext ctx) {
 		for (BlockPos p : CoopShape.all(controller)) {
 			if (level.isOutsideBuildHeight(p) || !level.getWorldBorder().isWithinBounds(p)) return false;

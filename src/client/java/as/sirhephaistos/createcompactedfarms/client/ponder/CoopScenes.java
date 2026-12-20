@@ -2,6 +2,7 @@ package as.sirhephaistos.createcompactedfarms.client.ponder;
 
 import as.sirhephaistos.createcompactedfarms.coop.CoopBlockEntity;
 import com.simibubi.create.foundation.ponder.CreateSceneBuilder;
+import as.sirhephaistos.createcompactedfarms.coop.CoopShape;
 import net.createmod.catnip.math.Pointing;
 import net.createmod.ponder.api.PonderPalette;
 import net.createmod.ponder.api.scene.SceneBuilder;
@@ -16,8 +17,8 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.phys.Vec3;
 
 /**
- * Structure compacted_coop.nbt (7x4x7): base plate, creative motor at (3,1,3), coop controller at (3,2,3) with its 17
- * parts over x 2..4, y 2..3, z 2..4, and a depot at (5,2,3) against the east side (chute side) of the bottom layer. Lang keys
+ * Structure compacted_coop.nbt (7x6x7): base plate, creative motor at (3,1,3), coop controller at (3,2,3) with its 35
+ * parts over x 2..4, y 2..5, z 2..4, and a depot at (5,2,3) against the east side (chute side) of the bottom layer. Lang keys
  * createcompactedfarms.ponder.compacted_coop.header / text_N follow showText order.
  */
 public final class CoopScenes {
@@ -32,9 +33,9 @@ public final class CoopScenes {
 		BlockPos controller = util.grid().at(3, 2, 3);
 		BlockPos motor = util.grid().at(3, 1, 3);
 		BlockPos depot = util.grid().at(5, 2, 3);
-		Selection coopSel = util.select().fromTo(2, 2, 2, 4, 3, 4);
+		Selection coopSel = util.select().fromTo(2, 2, 2, 4, 1 + CoopShape.HEIGHT, 4);
 		Selection motorSel = util.select().position(motor);
-		Vec3 top = util.vector().topOf(util.grid().at(3, 3, 3));
+		Vec3 top = util.vector().topOf(util.grid().at(3, 1 + CoopShape.HEIGHT, 3));
 		Vec3 side = util.vector().blockSurface(util.grid().at(4, 2, 3), Direction.EAST);
 
 		scene.idle(10);
@@ -46,7 +47,7 @@ public final class CoopScenes {
 				.text("The Compacted Coop keeps up to 1024 chickens as a simple number: no entities, no lag")
 				.pointAt(top).placeNearTarget();
 		scene.idle(90);
-		scene.overlay().showText(70).text("It takes a 3x3 area, 2 blocks tall. Placing it needs all 18 blocks free")
+		scene.overlay().showText(70).text("It takes a 3x3 area, " + CoopShape.HEIGHT + " blocks tall. Placing it needs all " + CoopShape.CELLS + " blocks free")
 				.pointAt(top).placeNearTarget();
 		scene.idle(80);
 

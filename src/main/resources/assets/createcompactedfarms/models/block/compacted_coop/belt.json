@@ -1,0 +1,50 @@
+{
+ "ambientocclusion": false,
+ "textures": {
+  "belt": "createcompactedfarms:block/compacted_coop/belt",
+  "particle": "createcompactedfarms:block/compacted_coop/belt"
+ },
+ "elements": [
+  {
+   "from": [
+    26.5,
+    11,
+    -12
+   ],
+   "to": [
+    31,
+    12.5,
+    28
+   ],
+   "faces": {
+    "up": {
+     "texture": "#belt",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#belt",
+     "uv": [
+      0,
+      0,
+      16,
+      1
+     ]
+    },
+    "south": {
+     "texture": "#belt",
+     "uv": [
+      0,
+      0,
+      16,
+      1
+     ]
+    }
+   }
+  }
+ ]
+}

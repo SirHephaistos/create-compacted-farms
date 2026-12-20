@@ -24,7 +24,7 @@ import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 /**
- * Controller of a compacted farm, at the bottom centre of its 3x3x2 structure. Renders the whole structure, takes a
+ * Controller of a compacted farm, at the bottom centre of its 3x3x4 structure. Renders the whole structure, takes a
  * vertical shaft from below and holds the block entity.
  */
 public class CoopBlock extends KineticBlock implements IBE<CoopBlockEntity> {
@@ -81,10 +81,10 @@ public class CoopBlock extends KineticBlock implements IBE<CoopBlockEntity> {
 		return onBlockEntityUse(level, pos, be -> be.onUse(player, hand));
 	}
 
-	/** Fills the 17 other cells; called by {@link CoopItem} after it checked that they are all free. */
+	/** Fills the 35 other cells; called by {@link CoopItem} after it checked that they are all free. */
 	public static void placeParts(Level level, BlockPos controller) {
 		for (int x = 0; x < 3; x++)
-			for (int y = 0; y < 2; y++)
+			for (int y = 0; y < CoopShape.HEIGHT; y++)
 				for (int z = 0; z < 3; z++)
 					if (!CoopShape.isController(x, y, z))
 						level.setBlock(CoopShape.cell(controller, x, y, z), ModBlocks.COOP_PART.at(x, y, z), Block.UPDATE_ALL);
@@ -101,7 +101,7 @@ public class CoopBlock extends KineticBlock implements IBE<CoopBlockEntity> {
 
 	private static void removeParts(Level level, BlockPos controller) {
 		for (int x = 0; x < 3; x++)
-			for (int y = 0; y < 2; y++)
+			for (int y = 0; y < CoopShape.HEIGHT; y++)
 				for (int z = 0; z < 3; z++) {
 					if (CoopShape.isController(x, y, z)) continue;
 					BlockPos p = CoopShape.cell(controller, x, y, z);

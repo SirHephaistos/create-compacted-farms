@@ -9,27 +9,30 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Geometry of the 3x3x2 multiblock. Cells are indexed by (x, y, z) with x, z in 0..2 and y in 0..1; the controller is
+ * Geometry of the 3x3x4 multiblock. Cells are indexed by (x, y, z) with x, z in 0..2 and y in 0..3; the controller is
  * cell (1, 0, 1), the bottom centre.
  */
 public final class CoopShape {
 	public static final int CX = 1, CY = 0, CZ = 1;
-	private static final VoxelShape[] OUTLINES = new VoxelShape[18];
+	/** Height in blocks; the footprint is always 3x3. */
+	public static final int HEIGHT = 4;
+	public static final int CELLS = 9 * HEIGHT;
+	private static final VoxelShape[] OUTLINES = new VoxelShape[CELLS];
 
 	static {
 		for (int x = 0; x < 3; x++)
-			for (int y = 0; y < 2; y++)
+			for (int y = 0; y < HEIGHT; y++)
 				for (int z = 0; z < 3; z++)
-					OUTLINES[index(x, y, z)] = Shapes.box(-x, -y, -z, 3 - x, 2 - y, 3 - z);
+					OUTLINES[index(x, y, z)] = Shapes.box(-x, -y, -z, 3 - x, HEIGHT - y, 3 - z);
 	}
 
 	private CoopShape() {}
 
 	public static int index(int x, int y, int z) {
-		return (x * 2 + y) * 3 + z;
+		return (x * HEIGHT + y) * 3 + z;
 	}
 
-	/** Outline of the whole structure as seen from cell (x, y, z), so the selection box covers all 18 blocks. */
+	/** Outline of the whole structure as seen from cell (x, y, z), so the selection box covers the whole structure. */
 	public static VoxelShape outline(int x, int y, int z) {
 		return OUTLINES[index(x, y, z)];
 	}
@@ -46,11 +49,11 @@ public final class CoopShape {
 		return x == CX && y == CY && z == CZ;
 	}
 
-	/** All 18 positions, controller included. */
+	/** All positions, controller included. */
 	public static List<BlockPos> all(BlockPos controller) {
-		List<BlockPos> list = new ArrayList<>(18);
+		List<BlockPos> list = new ArrayList<>(CELLS);
 		for (int x = 0; x < 3; x++)
-			for (int y = 0; y < 2; y++)
+			for (int y = 0; y < HEIGHT; y++)
 				for (int z = 0; z < 3; z++)
 					list.add(cell(controller, x, y, z));
 		return list;

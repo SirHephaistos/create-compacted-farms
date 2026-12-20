@@ -23,12 +23,12 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jetbrains.annotations.Nullable;
 
 /**
- * Invisible filler of the coop multiblock. Its state stores its cell in the 3x3x2 grid so the controller is found without
+ * Invisible filler of the coop multiblock. Its state stores its cell in the 3x3x4 grid so the controller is found without
  * a block entity. Using, breaking, picking, goggles and item transfer all forward to the controller.
  */
 public class CoopPartBlock extends Block implements IProxyHoveringInformation {
 	public static final IntegerProperty X = IntegerProperty.create("x", 0, 2);
-	public static final IntegerProperty Y = IntegerProperty.create("y", 0, 1);
+	public static final IntegerProperty Y = IntegerProperty.create("y", 0, CoopShape.HEIGHT - 1);
 	public static final IntegerProperty Z = IntegerProperty.create("z", 0, 2);
 
 	public CoopPartBlock(Properties properties) {

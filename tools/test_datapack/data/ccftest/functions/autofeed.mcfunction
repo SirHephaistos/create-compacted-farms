@@ -1,5 +1,5 @@
-tellraw @a [{"text":"CCFTEST hopper_left="},{"nbt":"Items","block":"1 7 1"}]
-setblock 1 7 1 air
+tellraw @a [{"text":"CCFTEST hopper_left="},{"nbt":"Items","block":"1 9 1"}]
+setblock 1 9 1 air
 ccf feed 1 6 1 minecraft:chicken_spawn_egg 64
 ccf feed 3 6 3 minecraft:potion{Entity:"minecraft:cow"} 1
 ccf feed 3 6 3 minecraft:potion{Entity:"minecraft:chicken"} 100

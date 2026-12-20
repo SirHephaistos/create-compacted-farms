@@ -5,6 +5,7 @@ from nbtlib import Compound, List, Int, String
 
 R = sys.argv[1]
 M = 'createcompactedfarms'
+HEIGHT = 4  # keep equal to CoopShape.HEIGHT
 A = os.path.join(R, 'assets', M)
 D = os.path.join(R, 'data')
 def w(path, data):
@@ -16,8 +17,8 @@ PONDER = {
         ("Farming Eggs with the Compacted Coop", "Produire des œufs avec le Poulailler compacté"),
         [("The Compacted Coop keeps up to 1024 chickens as a simple number: no entities, no lag",
           "Le Poulailler compacté garde jusqu'à 1024 poules sous forme d'un simple nombre : aucune entité, aucun lag"),
-         ("It takes a 3x3 area, 2 blocks tall. Placing it needs all 18 blocks free",
-          "Il occupe une surface de 3x3 sur 2 blocs de haut. Pour le poser, les 18 blocs doivent être libres"),
+         ("It takes a 3x3 area, %d blocks tall. Placing it needs all %d blocks free" % (HEIGHT, 9 * HEIGHT),
+          "Il occupe une surface de 3x3 sur %d blocs de haut. Pour le poser, les %d blocs doivent être libres" % (HEIGHT, 9 * HEIGHT)),
          ("Power it with a shaft into the centre of the bottom, at 32 RPM or more. 64 RPM lays twice as fast",
           "Alimentez-le par un arbre au centre du dessous, à 32 RPM ou plus. À 64 RPM, la ponte est deux fois plus rapide"),
          ("Use Chicken Spawn Eggs on it to add chickens, one per egg. Funnels and hoppers can feed any part too",
@@ -36,8 +37,8 @@ en = {
     "block.createcompactedfarms.coop_part": "Compacted Coop",
     "farm.createcompactedfarms.chicken.animals": "Chickens",
     "tooltip.createcompactedfarms.animals": "%s: %s / %s",
-    "tooltip.createcompactedfarms.coop_hint": "3x3x2 multiblock. Power from below at 32 RPM or more",
-    "message.createcompactedfarms.no_room": "Not enough room: the coop needs a free 3x3 area, 2 blocks tall",
+    "tooltip.createcompactedfarms.coop_hint": "3x3x%d multiblock. Power from below at 32 RPM or more" % HEIGHT,
+    "message.createcompactedfarms.no_room": "Not enough room: the coop needs a free 3x3 area, %d blocks tall" % HEIGHT,
     "message.createcompactedfarms.full": "Full: %2$s / %2$s %1$s",
     "message.createcompactedfarms.status": "%s: %s / %s | %s | Buffer: %s / %s",
     "message.createcompactedfarms.rate": "%s %s/min",
@@ -56,8 +57,8 @@ fr = {
     "block.createcompactedfarms.coop_part": "Poulailler compacté",
     "farm.createcompactedfarms.chicken.animals": "Poules",
     "tooltip.createcompactedfarms.animals": "%s : %s / %s",
-    "tooltip.createcompactedfarms.coop_hint": "Multibloc 3x3x2. Alimenter par le dessous à 32 RPM ou plus",
-    "message.createcompactedfarms.no_room": "Pas assez de place : le poulailler demande une zone libre de 3x3 sur 2 blocs de haut",
+    "tooltip.createcompactedfarms.coop_hint": "Multibloc 3x3x%d. Alimenter par le dessous à 32 RPM ou plus" % HEIGHT,
+    "message.createcompactedfarms.no_room": "Pas assez de place : le poulailler demande une zone libre de 3x3 sur %d blocs de haut" % HEIGHT,
     "message.createcompactedfarms.full": "Plein : %2$s / %2$s %1$s",
     "message.createcompactedfarms.status": "%s : %s / %s | %s | Réserve : %s / %s",
     "message.createcompactedfarms.rate": "%s %s/min",
@@ -111,7 +112,7 @@ w(os.path.join(D, M, 'loot_tables', 'blocks', 'compacted_coop.json'), {
          "ops": [{"source": "Animals", "target": "BlockEntityTag.Animals", "op": "replace"}]}]}],
                "conditions": [{"condition": "minecraft:survives_explosion"}]}]})
 
-# ---- ponder structure 7x4x7 ----
+# ---- ponder structure 7x(2+HEIGHT)x7 ----
 palette = [Compound({'Name': String('minecraft:white_concrete')}), Compound({'Name': String('minecraft:snow_block')}),
            Compound({'Name': String('create:creative_motor'), 'Properties': Compound({'facing': String('up')})}),
            Compound({'Name': String(M + ':compacted_coop')}),
@@ -126,13 +127,13 @@ put(3, 1, 3, 2)
 put(3, 2, 3, 3)
 put(5, 2, 3, 4)
 for px in range(3):
-    for py in range(2):
+    for py in range(HEIGHT):
         for pz in range(3):
             if (px, py, pz) == (1, 0, 1): continue
             palette.append(Compound({'Name': String(M + ':coop_part'), 'Properties': Compound(
                 {'x': String(str(px)), 'y': String(str(py)), 'z': String(str(pz))})}))
             put(2 + px, 2 + py, 2 + pz, len(palette) - 1)
-root = Compound({'size': List[Int]([Int(7), Int(4), Int(7)]), 'palette': List[Compound](palette),
+root = Compound({'size': List[Int]([Int(7), Int(2 + HEIGHT), Int(7)]), 'palette': List[Compound](palette),
                  'blocks': List[Compound](blocks), 'entities': List[Compound]([]), 'DataVersion': Int(3465)})
 p = os.path.join(A, 'ponder', 'compacted_coop.nbt'); os.makedirs(os.path.dirname(p), exist_ok=True)
 nbtlib.File(root, gzipped=True).save(p)

@@ -2,7 +2,7 @@
 
 Lag-free animal farms for [Create](https://modrinth.com/mod/create-fabric) on Fabric 1.20.1.
 
-**Compacted Coop**: a 3x3x2 multiblock that stores up to 1024 chickens as a number, without any
+**Compacted Coop**: a 3x3x4 multiblock that stores up to 1024 chickens as a number, without any
 entities. You power it with a shaft into the centre of its bottom face, at 32 RPM or more; at 64 RPM it
 produces twice as fast. It pushes its products into any inventory touching the sides of its bottom
 layer, or placed below it (depots, chests, belts, hoppers...). Funnels and hoppers can also insert
