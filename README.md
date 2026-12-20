@@ -95,4 +95,4 @@ file with a feed that has `"requires_mod"` set to a mod that does not exist.
 
 ## License
 
-Code under MIT (`LICENSE`). Art assets (textures, models, icons) are All Rights Reserved (`LICENSE-ASSETS`).
+Code under MIT (`LICENSE`). Art assets (textures, models, icons) are not licensed for reuse (`LICENSE-ASSETS`).
