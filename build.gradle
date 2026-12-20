@@ -49,12 +49,8 @@ dependencies {
 	modCompileOnly "dev.emi:emi-fabric:${project.emi_version}:api"
 	modLocalRuntime "dev.emi:emi-fabric:${project.emi_version}"
 
-	// Soul Science (sibling mod): dev runtime only, to test the Soul ARN phial feed. Needs Trinkets.
-	def soulScience = file("../soulscience-1.20.1/build/libs/soulscience-0.1.0.jar")
-	if (soulScience.exists()) {
-		modLocalRuntime files(soulScience)
-		modLocalRuntime "dev.emi:trinkets:${project.trinkets_version}"
-	}
+	// Soul Science is not loaded in dev: it needs Trinkets, whose mixin refmap does not remap under this Loom/Mojmap setup
+	// (crash on AbstractWidget.hovered). The phial feed path is tested with an equivalent feed in tools/test_datapack.
 }
 
 processResources {

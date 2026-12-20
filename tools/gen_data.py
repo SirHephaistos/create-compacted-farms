@@ -124,7 +124,7 @@ for x in range(7):
         put(x, 0, z, (x + z) % 2)
 put(3, 1, 3, 2)
 put(3, 2, 3, 3)
-put(1, 2, 3, 4)
+put(5, 2, 3, 4)
 for px in range(3):
     for py in range(2):
         for pz in range(3):

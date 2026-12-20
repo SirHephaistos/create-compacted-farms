@@ -17,7 +17,7 @@ import net.minecraft.world.phys.Vec3;
 
 /**
  * Structure compacted_coop.nbt (7x4x7): base plate, creative motor at (3,1,3), coop controller at (3,2,3) with its 17
- * parts over x 2..4, y 2..3, z 2..4, and a depot at (1,2,3) against the west side of the bottom layer. Lang keys
+ * parts over x 2..4, y 2..3, z 2..4, and a depot at (5,2,3) against the east side (chute side) of the bottom layer. Lang keys
  * createcompactedfarms.ponder.compacted_coop.header / text_N follow showText order.
  */
 public final class CoopScenes {
@@ -31,11 +31,11 @@ public final class CoopScenes {
 
 		BlockPos controller = util.grid().at(3, 2, 3);
 		BlockPos motor = util.grid().at(3, 1, 3);
-		BlockPos depot = util.grid().at(1, 2, 3);
+		BlockPos depot = util.grid().at(5, 2, 3);
 		Selection coopSel = util.select().fromTo(2, 2, 2, 4, 3, 4);
 		Selection motorSel = util.select().position(motor);
 		Vec3 top = util.vector().topOf(util.grid().at(3, 3, 3));
-		Vec3 side = util.vector().blockSurface(util.grid().at(2, 2, 3), Direction.WEST);
+		Vec3 side = util.vector().blockSurface(util.grid().at(4, 2, 3), Direction.EAST);
 
 		scene.idle(10);
 		scene.world().setKineticSpeed(coopSel, 0);
@@ -83,14 +83,14 @@ public final class CoopScenes {
 		});
 		scene.idle(50);
 
-		scene.world().showSection(util.select().position(depot), Direction.EAST);
+		scene.world().showSection(util.select().position(depot), Direction.WEST);
 		scene.idle(15);
 		scene.overlay().showText(90).attachKeyFrame()
 				.text("Eggs and shed feathers are pushed into any inventory touching the sides of the bottom layer or below it: depots, chests, belts...")
 				.pointAt(side).placeNearTarget();
 		for (int i = 0; i < 4; i++) {
 			scene.idle(20);
-			scene.world().createItemOnBeltLike(depot, Direction.EAST, new ItemStack(Items.EGG));
+			scene.world().createItemOnBeltLike(depot, Direction.WEST, i == 2 ? new ItemStack(Items.FEATHER) : new ItemStack(Items.EGG));
 		}
 		scene.idle(25);
 		scene.overlay().showControls(top, Pointing.DOWN, 50).rightClick();
