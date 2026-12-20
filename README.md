@@ -96,3 +96,9 @@ file with a feed that has `"requires_mod"` set to a mod that does not exist.
 ## License
 
 Code under MIT (`LICENSE`). Art assets (textures, models, icons) are not licensed for reuse (`LICENSE-ASSETS`).
+
+## About AI use
+
+This mod is free and free to use. It was made with AI assistance, code and art alike.
+
+I support everyone using AI to build their own projects, as long as those projects are non-commercial. Once a project becomes commercial and earns money, one of the first things it should do is pay an artist. For a mod, that means having an artist draw its textures and build its 3D models.
