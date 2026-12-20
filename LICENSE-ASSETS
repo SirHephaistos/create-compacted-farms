@@ -1,0 +1,20 @@
+Copyright (c) 2026 SirHephaistos. All Rights Reserved.
+
+The following files ("the Assets") are not licensed under the MIT License that
+covers the rest of this repository:
+
+- src/main/resources/assets/createcompactedfarms/textures/**
+- src/main/resources/assets/createcompactedfarms/models/**
+- src/main/resources/assets/createcompactedfarms/icon.png
+- src/main/resources/resourcepacks/** (textures, models and pack.png)
+
+No permission is granted to copy, modify, redistribute or reuse the Assets,
+in whole or in part, outside of this mod, except:
+
+- as part of unmodified builds of this mod distributed with it (for example,
+  in a modpack that includes the mod's jar), and
+- for personal, non-distributed use, such as resource packs made for your own
+  game.
+
+The Assets were created with AI assistance, and their provenance is therefore
+not warranted. They are provided "as is", without warranty of any kind.

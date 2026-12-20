@@ -92,3 +92,7 @@ file with a feed that has `"requires_mod"` set to a mod that does not exist.
   also take the items waiting inside.
 - Breaking any part drops the coop with its animals stored inside. The item tooltip shows how many.
 - Engineer's Goggles show the animals, each product per minute, the buffer and any missing RPM.
+
+## License
+
+Code under MIT (`LICENSE`). Art assets (textures, models, icons) are All Rights Reserved (`LICENSE-ASSETS`).

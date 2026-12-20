@@ -10,7 +10,7 @@
 	"contact": {
 		"sources": "https://github.com/SirHephaistos/createcompactedfarms"
 	},
-	"license": "MIT",
+	"license": ["MIT", "LicenseRef-All-Rights-Reserved-Assets"],
 	"icon": "assets/createcompactedfarms/icon.png",
 	"environment": "*",
 	"entrypoints": {
