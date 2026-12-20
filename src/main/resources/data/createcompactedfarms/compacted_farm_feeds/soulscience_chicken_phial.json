@@ -1,0 +1,10 @@
+{
+  "farm": "createcompactedfarms:chicken",
+  "item": "soulscience:filled_arn_phial",
+  "nbt": {
+    "Entity": "minecraft:chicken"
+  },
+  "animals": 16,
+  "remainder": "soulscience:arn_phial",
+  "requires_mod": "soulscience"
+}

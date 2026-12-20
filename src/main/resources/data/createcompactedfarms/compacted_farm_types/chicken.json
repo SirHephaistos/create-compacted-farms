@@ -1,0 +1,15 @@
+{
+  "entity": "minecraft:chicken",
+  "products": [
+    {
+      "item": "minecraft:egg",
+      "count": 1,
+      "ticks_per_animal": 9000
+    },
+    {
+      "item": "minecraft:feather",
+      "count": 1,
+      "ticks_per_animal": 45000
+    }
+  ]
+}

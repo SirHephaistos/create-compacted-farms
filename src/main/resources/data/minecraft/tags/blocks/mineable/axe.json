@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "createcompactedfarms:compacted_coop",
+    "createcompactedfarms:coop_part"
+  ]
+}

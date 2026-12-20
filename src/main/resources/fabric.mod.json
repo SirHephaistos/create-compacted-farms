@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "createcompactedfarms",
+	"version": "${version}",
+	"name": "Create Compacted Farms",
+	"description": "Lag-free animal farms for Create: the Compacted Coop keeps up to 1024 chickens as a number, no entities, and pushes eggs into adjacent inventories.",
+	"authors": [
+		"SirHephaistos"
+	],
+	"contact": {
+		"sources": "https://github.com/SirHephaistos/createcompactedfarms"
+	},
+	"license": "MIT",
+	"icon": "assets/createcompactedfarms/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"as.sirhephaistos.createcompactedfarms.CreateCompactedFarms"
+		],
+		"client": [
+			"as.sirhephaistos.createcompactedfarms.client.CreateCompactedFarmsClient"
+		],
+		"emi": [
+			"as.sirhephaistos.createcompactedfarms.client.compat.CcfEmiPlugin"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.15.0",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"create": ">=6.0.0"
+	},
+	"suggests": {
+		"emi": "*",
+		"soulscience": "*"
+	}
+}

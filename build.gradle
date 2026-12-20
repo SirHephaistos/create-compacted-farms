@@ -1,0 +1,84 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+repositories {
+	maven { name = 'Ladysnake'; url = 'https://maven.ladysnake.org/releases'; content { includeGroup 'dev.emi'; includeGroupByRegex 'dev\\.onyxstudios.*'; includeGroupByRegex 'org\\.ladysnake.*' } }
+	maven { name = 'TerraformersMC'; url = 'https://maven.terraformersmc.com/' } // EMI
+	// Create Fabric and its libraries (Porting Lib, Registrate, Flywheel, Milk Lib, ...)
+	maven { url = 'https://mvn.devos.one/snapshots/' }
+	maven { url = 'https://mvn.devos.one/releases/' }
+	maven { url = 'https://maven.jamieswhiteshirt.com/libs-release' }
+	maven { url = 'https://raw.githubusercontent.com/Fuzss/modresources/main/maven/' }
+	maven { url = 'https://maven.tterrag.com/' }
+	maven { url = 'https://jitpack.io/' }
+	maven { url = 'https://maven.createmod.net' } // Flywheel, Ponder
+	mavenCentral()
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"createcompactedfarms" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// Create: the Compacted Coop is a kinetic machine.
+	modImplementation("com.simibubi.create:create-fabric-${project.minecraft_version}:${project.create_version}") {
+		exclude group: 'com.github.AlphaMode', module: 'fakeplayerapi'
+	}
+
+	// EMI: optional recipe viewer plugin.
+	modCompileOnly "dev.emi:emi-fabric:${project.emi_version}:api"
+	modLocalRuntime "dev.emi:emi-fabric:${project.emi_version}"
+
+	// Soul Science (sibling mod): dev runtime only, to test the Soul ARN phial feed. Needs Trinkets.
+	def soulScience = file("../soulscience-1.20.1/build/libs/soulscience-0.1.0.jar")
+	if (soulScience.exists()) {
+		modLocalRuntime files(soulScience)
+		modLocalRuntime "dev.emi:trinkets:${project.trinkets_version}"
+	}
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 17
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.VERSION_17
+	targetCompatibility = JavaVersion.VERSION_17
+}
+
+jar {
+	def projectName = project.name
+	inputs.property "projectName", projectName
+	from("LICENSE") {
+		rename { "${it}_$projectName" }
+	}
+}
